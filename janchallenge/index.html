@@ -994,28 +994,22 @@ src="https://www.facebook.com/tr?id=1159782482636500&ev=PageView&noscript=1"
 <script type="text/babel">
 const { useState, useEffect, useRef, useCallback } = React;
 
-// The Black Friday price ends at 11am UK on Monday 30 November 2026. UK is
-// on GMT from 25 Oct until late March, so 11:00Z is 11:00 UK exactly.
+// The Black Friday price ends at 12pm UK on Monday 30 November 2026. UK is
+// on GMT from 25 Oct until late March, so 12:00Z is 12:00 UK exactly.
 // This is a real deadline: if it moves, change it here. If it is removed,
 // remove the countdown with it -- a clock running down to a date that does
 // not exist is what the DMCC Act 2024 treats as false urgency.
-const OFFER_END = new Date('2026-11-30T11:00:00Z').getTime();
+const OFFER_END = new Date('2026-11-30T12:00:00Z').getTime();
 // Only used as the countdown's screen-reader label; the deadline is not
 // written out anywhere on the page.
-const OFFER_END_TEXT = '11am on Monday 30th November';
+const OFFER_END_TEXT = '12pm on Monday 30th November';
 
 // Places remaining, shown by the offer card and the closing section.
 // Change this one number as they sell. It must match the real figure:
 // invented scarcity is an offence under the DMCC Act 2024.
-const PLACES_LEFT = 64;
+const PLACES_LEFT = 17;
 
 const CHECKOUT_URL = 'https://sales.thewlacademy.com/janchallenge/';
-
-// The promo has no end date. It runs until the 100 places are filled, so there
-// is no deadline constant here and the banner does not count down. If a real
-// closing date is ever set, add it here and say it in words on the page too.
-
-// Countdown numbers in the top banner. Off for now; set to true to bring the timer back.
 
 // PayPal checkout (NCP / "No-Code" payment link), January Challenge only.
 // Not shared with any other campaign: the founding-members, summer-challenge
