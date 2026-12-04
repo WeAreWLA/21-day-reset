@@ -71,6 +71,8 @@ ml('account', '1287540');
   .ticks li{display:flex;gap:12px;align-items:flex-start}
   .ticks svg{flex:none;margin-top:4px}
 
+  .foods{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 0;max-width:520px}
+  .foods img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
   .card{background:var(--paper);border:1px solid rgba(0,48,96,.08);border-radius:20px;padding:34px 32px 28px;box-shadow:0 30px 60px -30px rgba(0,48,96,.25),0 8px 20px -10px rgba(0,48,96,.1)}
   .card h2{font-family:"Libre Baskerville",serif;color:var(--navy);font-size:28px;line-height:1.15;margin:0 0 6px}
   .card h2 em{color:var(--coral);font-weight:400}
@@ -106,9 +108,14 @@ ml('account', '1287540');
   footer{text-align:center;font-size:13px;color:var(--muted);padding:0 0 32px}
 
   @media (max-width:860px){
-    .hero{grid-template-columns:1fr;gap:28px;padding:28px 0 40px;min-height:0}
+    .hero{grid-template-columns:1fr;gap:22px;padding:18px 0 40px;min-height:0}
+    .logo{width:48px;height:48px}
+    .top{padding-top:16px}
+    .tag{margin-bottom:14px}
     .lede{font-size:18px}
     .ticks{display:none}
+    .foods{gap:8px;margin-top:18px}
+    .foods img{border-radius:10px}
     .meals{grid-template-columns:1fr}
     .card{padding:26px 20px 22px}
     .anna{padding:36px 0 16px}
@@ -130,6 +137,12 @@ ml('account', '1287540');
         <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#E87F63"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Cook once, eat twice: less time in the kitchen</li>
         <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#E87F63"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Plus a full day meal guide</li>
       </ul>
+      <div class="foods">
+        <img src="/assets/7-day-guide/baked-oats.jpg" alt="Jam and coconut baked oats" width="300" height="300" />
+        <img src="/assets/7-day-guide/peanut-chicken-curry.jpg" alt="Slow cooker peanut chicken and sweet potato curry" width="300" height="300" />
+        <img src="/assets/7-day-guide/salmon-traybake.jpg" alt="Indian salmon traybake" width="300" height="300" />
+        <img src="/assets/7-day-guide/chilli-con-carne.jpg" alt="Low carb chilli con carne" width="300" height="300" />
+      </div>
     </div>
 
     <div class="card">
