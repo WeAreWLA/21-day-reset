@@ -74,6 +74,7 @@ ml('account', '1287540');
   .ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
   .ticks li{display:flex;gap:12px;align-items:flex-start}
   .ticks svg{flex:none;margin-top:4px}
+  .ticks strong{color:var(--navy)}
 
   .foods{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0 0;max-width:520px}
   .foods img{width:calc((100% - 36px)/4);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
@@ -118,7 +119,8 @@ ml('account', '1287540');
     .top{padding-top:16px}
     .tag{margin-bottom:14px}
     .lede{font-size:18px}
-    .ticks{display:none}
+    .ticks{gap:8px;font-size:16px}
+    .ticks svg{width:18px;height:18px;margin-top:3px}
     .foods{gap:8px;margin-top:18px}
     .foods img{border-radius:10px;width:calc((100% - 24px)/4)}
     .meals{grid-template-columns:1fr}
@@ -133,9 +135,13 @@ ml('account', '1287540');
   <div class="top"><span class="wordmark">The Weight Loss <em>&amp;</em> Lifestyle Academy</span></div>
   <section class="hero" id="optin">
     <div class="intro">
-      <span class="tag"><i></i>Free 7-day weight loss meal plan</span>
-      <h1>Lose weight with <em>meals you love</em></h1>
-      <p class="lede">A full week of recipes designed to get you results.</p>
+      <h1>Free 7-Day Weight Loss <em>Meal Plan</em></h1>
+      <p class="lede">Lose weight with meals you love. A full week of recipes designed to get you results.</p>
+      <ul class="ticks">
+        <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#F79F83"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Lose weight and curb sugar cravings.</strong> No shakes, no shortcuts.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#F79F83"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Nutritionist-approved recipes.</strong> Breakfast, lunch &amp; dinner for a full week.</span></li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#F79F83"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Built around real food.</strong> No calorie counting, meals you will love.</span></li>
+      </ul>
       <div class="foods">
         <img src="/assets/7-day-guide/baked-oats.jpg" alt="Jam and coconut baked oats" width="300" height="300" />
         <img src="/assets/7-day-guide/peanut-chicken-curry.jpg" alt="Slow cooker peanut chicken and sweet potato curry" width="300" height="300" />
@@ -147,7 +153,7 @@ ml('account', '1287540');
 
     <div class="card">
       <h2>Get your <em>free plan</em></h2>
-      <p class="sub">Tell us where to send it. It'll arrive in seconds.</p>
+      <p class="sub">Get instant access to your 7 day meal guide.</p>
       <form id="f" novalidate>
         <div class="field"><label for="first">First name</label><input id="first" autocomplete="given-name" placeholder="Your first name" /></div>
         <div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" /></div>
