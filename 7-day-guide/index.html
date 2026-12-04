@@ -59,10 +59,9 @@ ml('account', '1287540');
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 
   .top{text-align:center;padding:22px 0 0}
-  .brand{font-family:"Libre Baskerville",serif;font-weight:700;color:var(--navy);font-size:18px}
-  .brand em{font-weight:400;color:var(--coral);font-size:14px;margin-left:6px}
+  .logo{width:64px;height:64px;margin:0 auto}
 
-  .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:48px 0 56px}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:40px 0 56px;min-height:calc(100vh - 110px)}
   .tag{display:inline-flex;align-items:center;gap:8px;background:var(--peach);color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:20px}
   .tag i{width:7px;height:7px;border-radius:50%;background:var(--coral)}
   h1{font-family:"Libre Baskerville",serif;color:var(--navy);font-size:clamp(32px,4.4vw,52px);line-height:1.12;margin:0 0 18px;font-weight:700;letter-spacing:-.01em}
@@ -107,7 +106,7 @@ ml('account', '1287540');
   footer{text-align:center;font-size:13px;color:var(--muted);padding:0 0 32px}
 
   @media (max-width:860px){
-    .hero{grid-template-columns:1fr;gap:28px;padding:28px 0 40px}
+    .hero{grid-template-columns:1fr;gap:28px;padding:28px 0 40px;min-height:0}
     .lede{font-size:18px}
     .ticks{display:none}
     .meals{grid-template-columns:1fr}
@@ -118,7 +117,7 @@ ml('account', '1287540');
 </head>
 <body>
 
-<div class="top"><span class="brand">Weight Loss Academy<em>by Anna Wallace</em></span></div>
+<div class="top"><img class="logo" src="/assets/wla-mark-navy.png" alt="WLA, Weight Loss Academy" width="64" height="64" /></div>
 
 <main class="wrap">
   <section class="hero" id="optin">
@@ -145,42 +144,6 @@ ml('account', '1287540');
     </div>
   </section>
 </main>
-
-<section class="inside" id="inside">
-  <div class="wrap">
-    <h3>What's <em>inside</em></h3>
-    <p class="intro">Every meal is planned for you, and most are made once and eaten twice, so you're not cooking from scratch every day.</p>
-    <div class="meals">
-      <div class="meal"><h4>Breakfast</h4><ul>
-        <li>Lemon &amp; blueberry baked pancakes<span>Mon, Tue, Wed</span></li>
-        <li>Apple &amp; cinnamon smoothie<span>Thu, Fri</span></li>
-        <li>Jam &amp; coconut baked oats<span>Sat, Sun</span></li>
-      </ul></div>
-      <div class="meal"><h4>Lunch</h4><ul>
-        <li>Cheat's tomato soup<span>Mon, Tue, Wed</span></li>
-        <li>Full English shakshuka<span>Thu, Fri</span></li>
-        <li>Low carb chilli con carne<span>Sat, Sun</span></li>
-      </ul></div>
-      <div class="meal"><h4>Dinner</h4><ul>
-        <li>Slow cooker peanut chicken &amp; sweet potato curry<span>Mon, Tue</span></li>
-        <li>Chilli chicken baked potato<span>Wed, Thu</span></li>
-        <li>Slow cooker mince &amp; potatoes<span>Fri, Sat</span></li>
-        <li>Indian salmon traybake<span>Sun</span></li>
-      </ul></div>
-    </div>
-    <p class="plus">Plus a full day meal guide.</p>
-  </div>
-</section>
-
-<div class="wrap">
-  <div class="anna">
-    <img src="/assets/anna-portrait.jpg" alt="Anna Wallace" />
-    <p><strong>Created by Anna Wallace</strong>, BSc Food &amp; Nutrition, Registered Associate Nutritionist. 10 years and 50,000+ women supported.</p>
-  </div>
-  <div class="again"><a href="#optin">Get the free guide <span aria-hidden="true">→</span></a></div>
-</div>
-
-<footer>© Weight Loss Academy</footer>
 
 <script>
 (function(){
