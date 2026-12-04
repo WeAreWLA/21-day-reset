@@ -71,8 +71,8 @@ ml('account', '1287540');
   .ticks li{display:flex;gap:12px;align-items:flex-start}
   .ticks svg{flex:none;margin-top:4px}
 
-  .foods{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 0;max-width:520px}
-  .foods img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+  .foods{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:26px 0 0;max-width:520px}
+  .foods img{width:calc((100% - 36px)/4);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
   .card{background:var(--paper);border:1px solid rgba(0,48,96,.08);border-radius:20px;padding:34px 32px 28px;box-shadow:0 30px 60px -30px rgba(0,48,96,.25),0 8px 20px -10px rgba(0,48,96,.1)}
   .card h2{font-family:"Libre Baskerville",serif;color:var(--navy);font-size:28px;line-height:1.15;margin:0 0 6px}
   .card h2 em{color:var(--coral);font-weight:400}
@@ -115,7 +115,7 @@ ml('account', '1287540');
     .lede{font-size:18px}
     .ticks{display:none}
     .foods{gap:8px;margin-top:18px}
-    .foods img{border-radius:10px}
+    .foods img{border-radius:10px;width:calc((100% - 24px)/4)}
     .meals{grid-template-columns:1fr}
     .card{padding:26px 20px 22px}
     .anna{padding:36px 0 16px}
@@ -140,8 +140,8 @@ ml('account', '1287540');
       <div class="foods">
         <img src="/assets/7-day-guide/baked-oats.jpg" alt="Jam and coconut baked oats" width="300" height="300" />
         <img src="/assets/7-day-guide/peanut-chicken-curry.jpg" alt="Slow cooker peanut chicken and sweet potato curry" width="300" height="300" />
+        <img src="/assets/7-day-guide/blueberry-baked-pancakes.jpg" alt="Lemon and blueberry baked pancakes" width="300" height="300" />
         <img src="/assets/7-day-guide/salmon-traybake.jpg" alt="Indian salmon traybake" width="300" height="300" />
-        <img src="/assets/7-day-guide/chilli-con-carne.jpg" alt="Low carb chilli con carne" width="300" height="300" />
       </div>
     </div>
 
