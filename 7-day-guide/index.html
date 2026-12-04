@@ -59,7 +59,8 @@ ml('account', '1287540');
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 
   .top{text-align:center;padding:22px 0 0}
-  .logo{width:250px;height:auto;margin:0 auto}
+  .wordmark{font-family:"Libre Baskerville",serif;font-weight:700;color:var(--navy);font-size:20px;letter-spacing:-.005em}
+  .wordmark em{font-weight:400;color:var(--coral)}
 
   .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:40px 0 56px;min-height:calc(100vh - 110px)}
   .tag{display:inline-flex;align-items:center;gap:8px;background:var(--peach);color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:20px}
@@ -109,7 +110,7 @@ ml('account', '1287540');
 
   @media (max-width:860px){
     .hero{grid-template-columns:1fr;gap:22px;padding:18px 0 40px;min-height:0}
-    .logo{width:190px}
+    .wordmark{font-size:16px}
     .top{padding-top:16px}
     .tag{margin-bottom:14px}
     .lede{font-size:18px}
@@ -124,7 +125,7 @@ ml('account', '1287540');
 </head>
 <body>
 
-<div class="top"><img class="logo" src="/assets/wla-logo-full.png" alt="WLA, Weight Loss &amp; Lifestyle Academy" width="190" height="89" /></div>
+<div class="top"><span class="wordmark">The Weight Loss <em>&amp;</em> Lifestyle Academy</span></div>
 
 <main class="wrap">
   <section class="hero" id="optin">
