@@ -62,8 +62,9 @@ ml('account', '1287540');
   .wordmark{font-family:"Libre Baskerville",serif;font-weight:700;color:var(--navy);font-size:20px;letter-spacing:-.005em}
   .wordmark em{font-weight:400;color:var(--coral)}
 
-  .hero{display:grid;grid-template-columns:1.05fr 1fr;grid-template-areas:"intro card";column-gap:56px;row-gap:0;align-items:center;align-content:center;padding:40px 0 56px;min-height:calc(100vh - 160px)}
-  .intro{grid-area:intro}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;grid-template-rows:auto auto;grid-template-areas:"intro card" "more card";column-gap:56px;row-gap:0;align-items:center;align-content:center;padding:40px 0 56px;min-height:calc(100vh - 160px)}
+  .intro{grid-area:intro;align-self:end}
+  .more{grid-area:more;align-self:start}
   .body{grid-area:body;align-self:start;margin:22px 0 0;max-width:520px;font-size:17px;color:var(--ink)}
   .card{grid-area:card}
   .tag{display:inline-flex;align-items:center;gap:8px;background:var(--peach);color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:20px}
@@ -113,12 +114,13 @@ ml('account', '1287540');
   footer{text-align:center;font-size:13px;color:var(--muted);padding:0 0 32px}
 
   @media (max-width:860px){
-    .hero{grid-template-columns:1fr;grid-template-areas:"intro" "card";row-gap:22px;padding:18px 0 40px;min-height:0}
+    .hero{grid-template-columns:1fr;grid-template-areas:"intro" "card" "more";row-gap:22px;padding:18px 0 40px;min-height:0}
     .body{margin:4px 0 0}
     .wordmark{font-size:16px}
     .top{padding-top:16px}
     .tag{margin-bottom:14px}
-    .lede{font-size:18px}
+    .lede{font-size:18px;margin-bottom:0}
+    .more{margin-top:6px}
     .ticks{gap:8px;font-size:16px}
     .ticks svg{width:18px;height:18px;margin-top:3px}
     .foods{gap:8px;margin-top:18px}
@@ -137,6 +139,9 @@ ml('account', '1287540');
     <div class="intro">
       <h1>Free 7-Day Weight Loss <em>Meal Plan</em></h1>
       <p class="lede">Lose weight with meals you love. A full week of recipes designed to get you results.</p>
+    </div>
+
+    <div class="more">
       <ul class="ticks">
         <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#F79F83"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Lose weight and curb sugar cravings.</strong> No shakes, no shortcuts.</span></li>
         <li><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#F79F83"/><path d="M6 10.5l2.5 2.5L14 7.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span><strong>Nutritionist-approved recipes.</strong> Breakfast, lunch &amp; dinner for a full week.</span></li>
