@@ -2,14 +2,14 @@
 <html lang="en-GB"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--off:#F2F0ED;--ink:#141414;--accent:#C8553D}
+:root{--off:#F9F7F4;--ink:#003060;--accent:#E87F63}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#ccc}
 .s{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:40px;background:var(--off);color:var(--ink);font-family:'Instrument Serif',serif}
 .t{font-weight:400;line-height:.95;letter-spacing:-.02em}
 i{font-style:italic}
 .b{font-family:Inter,sans-serif;font-size:44px;line-height:1.45;letter-spacing:-.01em}
-.n{position:absolute;top:64px;right:76px;font-family:Inter;font-size:26px;color:#8a8580}
+.n{position:absolute;top:64px;right:76px;font-family:Inter;font-size:26px;color:#5B6B82}
 .photo{position:absolute;background-size:cover;background-position:center}
 .pad{position:absolute;left:84px;right:84px}
 .shadow{text-shadow:0 2px 18px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.35)}
@@ -17,10 +17,10 @@ i{font-style:italic}
 .dots span{width:90px;height:90px;border-radius:50%;border:3px solid var(--ink)}
 .dots span.on{background:var(--accent);border-color:var(--accent)}
 .lbl{font-family:Inter;font-size:30px;font-weight:500}
-.ev{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #d8d2cb;padding:26px 0;font-family:Inter;font-size:42px}
+.ev{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #D9CFC3;padding:26px 0;font-family:Inter;font-size:42px}
 .ev span.y,.ev span.n2{width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:500}
 .ev span.y{background:var(--accent);color:#fff}
-.ev span.n2{border:3px solid #b9b2aa;color:#b9b2aa}
+.ev span.n2{border:3px solid #D9CFC3;color:#5B6B82}
 .months{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:56px 0 0}
 .months div{height:118px;border-radius:14px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-family:Inter;font-size:32px;color:#c9d3df}
 .months div.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:500}
@@ -29,7 +29,7 @@ i{font-style:italic}
 <!-- 1 cover -->
 <section class="s" id="S1">
   <div class="photo" style="inset:0;background-image:url(/carousels/photos/anna-winter-walk-scarf.jpg);background-position:center 0%"></div>
-  <div class="photo" style="inset:0;background:linear-gradient(180deg,rgba(10,25,45,.62) 0%,rgba(10,25,45,.45) 30%,rgba(10,25,45,0) 52%,rgba(0,0,0,0) 80%,rgba(0,0,0,.3))"></div>
+  <div class="photo" style="inset:0;background:linear-gradient(180deg,rgba(0,48,96,.62) 0%,rgba(0,48,96,.45) 30%,rgba(0,48,96,0) 52%,rgba(0,0,0,0) 80%,rgba(0,0,0,.3))"></div>
   <div class="pad t shadow" style="top:80px;color:#fff;font-size:114px">How to enjoy your Christmas plans <i>without</i> sabotaging your weight loss goals</div>
   <div class="shadow" style="position:absolute;right:76px;bottom:70px;color:#fff;font-family:Inter;font-size:30px">save this →</div>
 </section>
@@ -54,14 +54,14 @@ i{font-style:italic}
     <p class="b" style="margin-top:40px">We can't always control what's in front of us when we're out. What you <i style="font-family:Inter">can</i> control is how much you eat.</p>
   </div>
   <svg style="position:absolute;left:50%;margin-left:-300px;top:650px" width="600" height="600" viewBox="0 0 600 600">
-    <circle cx="300" cy="300" r="290" fill="#fff" stroke="#d8d2cb" stroke-width="4"/>
+    <circle cx="300" cy="300" r="290" fill="#fff" stroke="#D9CFC3" stroke-width="4"/>
     <circle cx="300" cy="300" r="240" fill="none" stroke="#ece7e1" stroke-width="3"/>
-    <path d="M300 300 L300 70 A230 230 0 0 0 300 530 Z" fill="#9DB08E"/>
-    <path d="M300 300 L300 70 A230 230 0 0 1 530 300 Z" fill="#C8553D"/>
-    <path d="M300 300 L530 300 A230 230 0 0 1 300 530 Z" fill="#E6BE8A"/>
+    <path d="M300 300 L300 70 A230 230 0 0 0 300 530 Z" fill="#003060"/>
+    <path d="M300 300 L300 70 A230 230 0 0 1 530 300 Z" fill="#E87F63"/>
+    <path d="M300 300 L530 300 A230 230 0 0 1 300 530 Z" fill="#F5D9CE"/>
     <text x="185" y="310" text-anchor="middle" font-family="Inter" font-size="46" font-weight="500" fill="#fff">½ veg</text>
     <text x="400" y="215" text-anchor="middle" font-family="Inter" font-size="38" font-weight="500" fill="#fff">¼ protein</text>
-    <text x="400" y="410" text-anchor="middle" font-family="Inter" font-size="38" font-weight="500" fill="#141414">¼ carbs</text>
+    <text x="400" y="410" text-anchor="middle" font-family="Inter" font-size="38" font-weight="500" fill="#003060">¼ carbs</text>
   </svg>
 </section>
 
@@ -103,7 +103,7 @@ i{font-style:italic}
 </section>
 
 <!-- 7 it's December -->
-<section class="s" id="S7" style="background:#0B2440;color:#fff"><div class="n" style="color:#9fb0c4">6 / 6</div>
+<section class="s" id="S7" style="background:#003060;color:#fff"><div class="n" style="color:#9fb0c4">6 / 6</div>
   <div class="pad" style="top:150px">
     <div class="t" style="font-size:170px">It's <i>December.</i></div>
     <p class="b" style="margin-top:44px">Try not to get yourself into a tizzy about your nutrition. Do what you can.</p>
