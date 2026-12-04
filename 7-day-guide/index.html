@@ -185,7 +185,7 @@ ml('account', '1287540');
     fd.append('fields[email]',email.value.trim());
     keys.forEach(function(k){if(p.get(k))fd.append('fields['+k+']',p.get(k))});
     fd.append('ml-submit','1'); fd.append('anticsrf','true');
-    fetch('https://assets.mailerlite.com/jsonp/1287540/forms/183714149422860129/subscribe',{method:'POST',body:fd,mode:'no-cors'})
+    fetch('https://assets.mailerlite.com/jsonp/1287540/forms/205939024288810741/subscribe',{method:'POST',body:fd,mode:'no-cors'})
     .finally(function(){
       if(window.fbq)fbq('track','Lead',{content_name:'7 Day Meal Guide',content_category:'optin'});
       if(window.gtag)gtag('event','generate_lead',{freebie:'7_day_meal_guide'});
