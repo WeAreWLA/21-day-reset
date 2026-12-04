@@ -62,8 +62,8 @@ ml('account', '1287540');
   .wordmark{font-family:"Libre Baskerville",serif;font-weight:700;color:var(--navy);font-size:20px;letter-spacing:-.005em}
   .wordmark em{font-weight:400;color:var(--coral)}
 
-  .hero{display:grid;grid-template-columns:1.05fr 1fr;grid-template-areas:"intro card" "body card";column-gap:56px;row-gap:0;align-items:center;align-content:center;padding:40px 0 56px;min-height:calc(100vh - 160px)}
-  .intro{grid-area:intro;align-self:end}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;grid-template-areas:"intro card";column-gap:56px;row-gap:0;align-items:center;align-content:center;padding:40px 0 56px;min-height:calc(100vh - 160px)}
+  .intro{grid-area:intro}
   .body{grid-area:body;align-self:start;margin:22px 0 0;max-width:520px;font-size:17px;color:var(--ink)}
   .card{grid-area:card}
   .tag{display:inline-flex;align-items:center;gap:8px;background:var(--peach);color:var(--navy);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:20px}
@@ -113,7 +113,7 @@ ml('account', '1287540');
   footer{text-align:center;font-size:13px;color:var(--muted);padding:0 0 32px}
 
   @media (max-width:860px){
-    .hero{grid-template-columns:1fr;grid-template-areas:"intro" "card" "body";row-gap:22px;padding:18px 0 40px;min-height:0}
+    .hero{grid-template-columns:1fr;grid-template-areas:"intro" "card";row-gap:22px;padding:18px 0 40px;min-height:0}
     .body{margin:4px 0 0}
     .wordmark{font-size:16px}
     .top{padding-top:16px}
@@ -149,8 +149,7 @@ ml('account', '1287540');
         <img src="/assets/7-day-guide/salmon-traybake.jpg" alt="Indian salmon traybake" width="300" height="300" />
       </div>
     </div>
-    <p class="body">Open the plan and you'll know what to make for breakfast, lunch and dinner from Monday to Sunday. Think easy bakes, filling lunches and dinners the whole family can eat, all built around the WLA Formula so you can get started without counting calories.</p>
-
+ 
     <div class="card">
       <h2>Get your <em>free plan</em></h2>
       <p class="sub">Get instant access to your 7 day meal guide.</p>
