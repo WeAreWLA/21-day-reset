@@ -104,7 +104,12 @@ function TopBanner() {
   return (
     <div className="urgency-banner top-banner" role="timer" aria-live="off">
       <span><strong><span aria-hidden="true">🎁 </span>Free cookbook bonus ends in</strong></span>
-      <span className="tb-clock">{d}d {pad(h)}h {pad(m)}m {pad(sec)}s</span>
+      <span className="tb-clock">
+        <span className="tb-unit"><b>{d}</b>{d === 1 ? 'day' : 'days'}</span>
+        <span className="tb-unit"><b>{pad(h)}</b>hrs</span>
+        <span className="tb-unit"><b>{pad(m)}</b>mins</span>
+        <span className="tb-unit"><b>{pad(sec)}</b>secs</span>
+      </span>
     </div>
   );
 }
