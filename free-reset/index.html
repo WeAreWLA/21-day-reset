@@ -130,6 +130,16 @@ ml('account', '1287540');
   .form-card.v2 .v2-body strong { font-weight: 700; color: #333; }
   .form-card.v2 .v2-body .v2-underline { font-style: italic; text-decoration: underline; text-underline-offset: 3px; }
   .form-card.v2 .v2-kickoff { font-family: "Alegreya Sans", sans-serif; font-size: 16px; line-height: 1.4; color: var(--navy); font-weight: 600; margin: 0 0 22px; }
+  .form-card.v2 .v2-kicker { align-self: center; display: inline-block; background: rgba(217,119,87,0.12); color: var(--coral); font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 7px 16px; border-radius: 999px; margin: 0 0 16px; }
+  @media (max-width: 480px) { .form-card.v2 .v2-kicker { font-size: 12px; letter-spacing: 0.08em; padding: 6px 12px; } }
+  .form-card.v2 h1.v2-title { font-size: clamp(30px, 3.2vw, 40px); line-height: 1.1; margin: 0 0 14px; }
+  .form-card.v2 .v2-price { display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 22px; font-family: 'Libre Baskerville', serif; }
+  .form-card.v2 .v2-was { font-size: 20px; color: var(--muted); text-decoration: line-through; text-decoration-color: var(--coral); text-decoration-thickness: 2px; }
+  .form-card.v2 .v2-free { font-size: clamp(24px, 2.4vw, 28px); font-weight: 700; color: var(--coral); }
+  .form-card.v2 .v2-bullets { list-style: none; padding: 0; margin: 0 auto 24px; display: inline-flex; flex-direction: column; gap: 10px; text-align: left; align-self: center; }
+  .form-card.v2 .v2-bullets li { position: relative; padding-left: 36px; font-size: clamp(18px, 1.7vw, 20px); line-height: 1.35; color: #333; }
+  .form-card.v2 .v2-bullets li strong { color: var(--navy); font-weight: 700; }
+  .form-card.v2 .v2-bullets li::before { content: ''; position: absolute; left: 0; top: 1px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 12.5 10 16.5 18 8'/%3E%3C/svg%3E") center / 14px no-repeat; }
   .form-card.v2 form { margin: 0; }
   .form-card.v2 .field { margin-bottom: 12px; text-align: left; }
   .form-card.v2 .field label { position: absolute; left: -9999px; }
@@ -549,15 +559,14 @@ function Hero() {
 
       <div className="form-wrap">
         <div className="form-card v2">
-          <h1 className="v2-title"><span className="v2-title-free">FREE</span><span className="v2-title-sep"> - </span>5 Day Fat Loss Reset</h1>
-          <div className="v2-offer">
-            <span className="v2-offer-line v2-coral">Normally £47!</span>
-            <span className="v2-offer-line v2-navy">Join For FREE!</span>
-          </div>
-          <p className="v2-body">
-            Lose Up To <strong>5 Pounds</strong>, <strong>Gain Energy</strong>, <strong>Confidence</strong> and <span className="v2-underline">Say Goodbye To Sugar Cravings</span> in 5 Days
-          </p>
-          <p className="v2-kickoff">{isLaunchDay() ? 'Kicks off today!' : 'Kicks off Monday 4th January'}</p>
+          <span className="v2-kicker">{isLaunchDay() ? 'Kicks off today!' : 'Kicks off Monday 4th January'}</span>
+          <h1 className="v2-title">5 Day Fat Loss Reset</h1>
+          <p className="v2-price"><span className="v2-was">Normally £47</span><span className="v2-free">Join For FREE</span></p>
+          <ul className="v2-bullets">
+            <li>Lose up to <strong>5 pounds</strong></li>
+            <li>More <strong>energy</strong> and <strong>confidence</strong></li>
+            <li>Say goodbye to <strong>sugar cravings</strong></li>
+          </ul>
           <form onSubmit={onSubmit} noValidate>
             <input type="hidden" name="fields[utm_source]"   value={utm.utm_source}   readOnly />
             <input type="hidden" name="fields[utm_medium]"   value={utm.utm_medium}   readOnly />
