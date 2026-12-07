@@ -443,6 +443,51 @@ ml('account', '1287540');
   @media (max-width: 980px) { .hero.ba-right { grid-template-columns: 1fr; } }
   @media (max-width: 980px) { .hero-image-wrap.before-after { min-height: 0; max-height: none; } }
   .top-banner .urg-pulse { background: #003060; box-shadow: none; animation: none; }
+  /* Hero in the style of the January Challenge page */
+  .jhero { max-width: 1240px; margin: 0 auto; padding: 44px 28px 72px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: start; }
+  .jh-h1 { font-family: 'Libre Baskerville', serif; color: var(--navy); font-size: clamp(34px, 4.4vw, 56px); line-height: 1.08; font-weight: 700; margin: 0 0 22px; letter-spacing: -0.01em; }
+  .jh-h1 span { color: var(--coral); font-style: italic; font-weight: 500; }
+  .jh-promises { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 12px; max-width: 560px; }
+  .jh-promises li { display: flex; align-items: flex-start; gap: 12px; font-family: 'Libre Baskerville', serif; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.4; color: var(--navy); }
+  .jh-promises li strong { font-weight: 700; }
+  .jh-mark { flex: none; width: 28px; height: 28px; border-radius: 50%; background: rgba(247,159,131,0.25); color: var(--coral); display: grid; place-items: center; font-size: 12px; font-weight: 700; margin-top: 1px; }
+  .jh-card { max-width: 560px; padding: 24px 26px; background: var(--paper); border: 1px solid rgba(14,39,70,0.08); border-left: 4px solid var(--coral); border-radius: 14px; box-shadow: 0 18px 36px -22px rgba(14,39,70,0.22); }
+  .jh-line { font-family: 'Libre Baskerville', serif; font-weight: 700; color: var(--navy); font-size: clamp(20px, 2.1vw, 25px); line-height: 1.3; }
+  .jh-line em { color: var(--coral); font-style: italic; font-weight: 500; }
+  .jh-line s { color: var(--muted); font-weight: 500; text-decoration-thickness: 1.5px; }
+  .jh-line + .jh-line { margin-bottom: 12px; }
+  .jh-tick { font-size: 17px; font-weight: 700; color: var(--ink); margin: 0 0 10px; line-height: 1.4; }
+  .jh-tick { padding-left: 24px; text-indent: -24px; }
+  .jh-tick::before { content: '✓'; color: var(--coral); font-weight: 800; display: inline-block; width: 24px; text-indent: 0; }
+  .jh-bonus { display: inline-block; text-indent: 0; margin-right: 6px; padding: 2px 9px; border-radius: 999px; background: var(--coral); color: var(--navy); font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; vertical-align: 2px; }
+  .jh-deadline { display: inline-block; margin: 2px 0 4px; padding: 8px 16px; background: var(--coral); color: var(--navy); border-radius: 999px; font-size: 15px; font-weight: 700; line-height: 1.35; }
+  .jh-form { margin-top: 18px; }
+  .jh-form .field { margin-bottom: 12px; }
+  .jh-form .field label { position: absolute; left: -9999px; }
+  .jh-form .field input { padding: 13px 15px; font-size: 16px; }
+  .jh-form .submit-btn { padding: 15px 18px; font-size: 17px; margin-top: 2px; }
+  .jh-foot { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 13px; line-height: 1.45; color: var(--muted); margin: 14px 0 0; text-align: center; }
+  .jh-start { margin-top: 16px; max-width: 560px; display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: var(--cream-2); border-radius: 12px; font-size: 16px; line-height: 1.4; color: var(--ink); }
+  .jh-start strong { color: var(--navy); }
+  .jh-start-ic { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--paper); color: var(--coral); display: grid; place-items: center; }
+  .jh-start-ic svg { width: 20px; height: 20px; }
+  .jh-image-wrap { position: relative; }
+  .jh-image { position: relative; aspect-ratio: 1 / 1; border-radius: 16px; overflow: hidden; background: var(--cream-2); box-shadow: 0 30px 60px -28px rgba(14,39,70,0.30); }
+  .jh-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .jh-image .ba-label { bottom: auto; top: 14px; }
+  .jh-cred { position: absolute; bottom: -52px; right: -20px; max-width: 250px; background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 18px 22px; box-shadow: 0 20px 40px -18px rgba(80,40,20,0.25); z-index: 3; }
+  .jh-cred-lab { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 13px; color: var(--coral); margin-bottom: 6px; }
+  .jh-cred-name { font-family: 'Libre Baskerville', serif; font-size: 22px; color: var(--navy); margin-bottom: 2px; }
+  .jh-cred-sub { font-size: 12.5px; color: var(--muted); letter-spacing: 0.02em; line-height: 1.4; }
+  @media (max-width: 980px) {
+    .jhero { grid-template-columns: 1fr; gap: 28px; padding: 28px 16px 40px; }
+    .jh-card { padding: 20px 18px; max-width: none; }
+    .jh-start { max-width: none; }
+    .jh-image-wrap { display: flex; flex-direction: column; gap: 14px; }
+    .jh-cred { position: static; max-width: none; padding: 14px 16px; }
+    .jh-cred-name { font-size: 19px; }
+    .jh-deadline { border-radius: 14px; font-size: 14px; padding: 8px 14px; }
+  }
   .sticky-cta { display: none; }
   @media (max-width: 880px) {
     .sticky-cta { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(249,247,244,0.96); border-top: 1px solid rgba(14,39,70,0.1); box-shadow: 0 -10px 30px -12px rgba(14,39,70,0.25); transform: translateY(110%); transition: transform .25s ease; }
@@ -506,6 +551,17 @@ const focusOptin = () => {
   setTimeout(() => { const el = document.querySelector('#optin input:not([type=hidden])'); if (el) el.focus({ preventScroll: true }); }, 600);
 };
 
+const isBonusLive = () => {
+  // Cookbook bonus runs until the end of 23rd December (UK time)
+  try {
+    const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(new Date()).reduce((a, p) => (a[p.type] = p.value, a), {});
+    return (parts.year + parts.month + parts.day) < '20261224';
+  } catch (_) {
+    return new Date() < new Date('2026-12-24T00:00:00Z');
+  }
+};
+
 function TopBanner() {
   return (
     <div className="urgency-banner top-banner" role="note">
@@ -567,27 +623,26 @@ function Hero() {
   };
 
   return (
-    <section className="hero ba-right" id="optin">
-      <div className="hero-image-wrap before-after">
-        <div className="ba-frame">
-          <img src="/assets/anna-before-after-2.jpg" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" loading="eager" />
-          <span className="ba-label before">Before</span>
-          <span className="ba-label after">After</span>
-        </div>
-        <p className="ba-caption"><strong>Anna Wallace</strong>, founder of the WLA</p>
-      </div>
+    <section className="jhero" id="optin">
+      <div className="jh-copy">
+        <h1 className="jh-h1">The FREE 5 Day<br/><span>Fat Loss Reset</span></h1>
+        <ul className="jh-promises">
+          <li><span className="jh-mark">✦</span><span><strong>Lose up to 5 pounds</strong> in 5 days</span></li>
+          <li><span className="jh-mark">✦</span><span><strong>Say goodbye</strong> to sugar cravings</span></li>
+          <li><span className="jh-mark">✦</span><span><strong>Feel less bloated</strong> and lighter in your clothes</span></li>
+          <li><span className="jh-mark">✦</span><span><strong>More energy</strong> and confidence</span></li>
+        </ul>
 
-      <div className="form-wrap">
-        <div className="form-card v2">
-          <span className="v2-kicker">{isLaunchDay() ? 'Kicks off today!' : 'Kicks off Monday 4th January'}</span>
-          <h1 className="v2-title">5 Day Fat Loss Reset</h1>
-          <p className="v2-price"><span className="v2-was">Normally £47</span><span className="v2-free">Join For FREE</span></p>
-          <ul className="v2-bullets">
-            <li>Lose up to <strong>5 pounds</strong></li>
-            <li>More <strong>energy</strong> and <strong>confidence</strong></li>
-            <li>Say goodbye to <strong>sugar cravings</strong></li>
-          </ul>
-          <form onSubmit={onSubmit} noValidate>
+        <div className="jh-card">
+          <div className="jh-line">Join the <em>5 Day Fat Loss Reset</em></div>
+          <div className="jh-line">Normally <s>£47</s>, <em>FREE this round</em></div>
+          <div className="jh-tick">Live daily coaching with Anna</div>
+          {isBonusLive() && (
+            <div className="jh-tick"><span className="jh-bonus">Bonus</span> FREE Weight Loss Cookbook straight to your inbox</div>
+          )}
+          {isBonusLive() && <div className="jh-deadline">Join before Christmas Eve to get the cookbook</div>}
+
+          <form onSubmit={onSubmit} noValidate className="jh-form">
             <input type="hidden" name="fields[utm_source]"   value={utm.utm_source}   readOnly />
             <input type="hidden" name="fields[utm_medium]"   value={utm.utm_medium}   readOnly />
             <input type="hidden" name="fields[utm_campaign]" value={utm.utm_campaign} readOnly />
@@ -604,7 +659,25 @@ function Hero() {
               {loading ? 'Reserving…' : <>Reserve A FREE Place Now! <Arrow /></>}
             </button>
           </form>
-          <p className="v2-foot">Once registered, check your emails for next steps and access to free tools and coaching!</p>
+          <p className="jh-foot">Once registered, check your emails for next steps and access to free tools and coaching!</p>
+        </div>
+
+        <div className="jh-start">
+          <span className="jh-start-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg></span>
+          <span>{isLaunchDay() ? <><strong>The reset starts today.</strong> Still time to join.</> : <><strong>Reset starts Monday 4th January.</strong> Live sessions are recorded.</>}</span>
+        </div>
+      </div>
+
+      <div className="jh-image-wrap">
+        <div className="jh-image">
+          <img src="/assets/anna-before-after-2.jpg" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" fetchpriority="high" decoding="async" />
+          <span className="ba-label before">Before</span>
+          <span className="ba-label after">After</span>
+        </div>
+        <div className="jh-cred">
+          <div className="jh-cred-lab">Led by</div>
+          <div className="jh-cred-name">Anna Wallace</div>
+          <div className="jh-cred-sub">BSc Food &amp; Nutrition<br/>Registered Associate Nutritionist</div>
         </div>
       </div>
     </section>
@@ -734,7 +807,7 @@ function Inside() {
       <div className="inside-grid">
         {items.map((it, i) => (
           <div className="feat" key={i}>
-            {it.bonus && <span className="bonus-pill">Bonus</span>}
+            {it.bonus && isBonusLive() && <span className="bonus-pill">Bonus · Join before 24th Dec</span>}
             <div className="ic">{it.ic}</div>
             <h3>{it.t}</h3>
             <p>{it.d}</p>
