@@ -430,7 +430,17 @@ ml('account', '1287540');
   .portrait.before-after img { border-radius: 14px; box-shadow: 0 30px 60px -30px rgba(14,39,70,0.3); height: auto; }
   .portrait.before-after .signature-tag { position: static; display: inline-block; margin-top: 14px; background: none; backdrop-filter: none; padding: 0; }
   .hero-image-wrap.before-after { align-self: center; background: none; }
+  .hero.ba-right { grid-template-columns: 1fr 0.85fr; }
+  .hero.ba-right .hero-image-wrap { order: 2; }
+  .hero-image-wrap.before-after { overflow: visible; box-shadow: none; border-radius: 0; }
+  .hero-image-wrap.before-after .ba-frame { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(14,39,70,0.25); }
   .hero-image-wrap.before-after img { position: static; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+  .ba-label { position: absolute; bottom: 14px; background: rgba(255,255,255,0.92); color: var(--navy); font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
+  .ba-label.before { left: 14px; }
+  .ba-label.after { left: calc(51% + 14px); }
+  .ba-caption { margin: 14px 0 0; text-align: center; font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 16px; color: var(--muted); }
+  .ba-caption strong { color: var(--navy); font-style: normal; font-weight: 700; }
+  @media (max-width: 980px) { .hero.ba-right { grid-template-columns: 1fr; } }
   @media (max-width: 980px) { .hero-image-wrap.before-after { min-height: 0; max-height: none; } }
   .top-banner .urg-pulse { background: #003060; box-shadow: none; animation: none; }
   .sticky-cta { display: none; }
@@ -557,9 +567,14 @@ function Hero() {
   };
 
   return (
-    <section className="hero" id="optin">
+    <section className="hero ba-right" id="optin">
       <div className="hero-image-wrap before-after">
-        <img src="/assets/anna-before-after-2.jpg" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" loading="eager" />
+        <div className="ba-frame">
+          <img src="/assets/anna-before-after-2.jpg" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" loading="eager" />
+          <span className="ba-label before">Before</span>
+          <span className="ba-label after">After</span>
+        </div>
+        <p className="ba-caption"><strong>Anna Wallace</strong>, founder of the WLA</p>
       </div>
 
       <div className="form-wrap">
