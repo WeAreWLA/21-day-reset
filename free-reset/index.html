@@ -405,6 +405,28 @@ ml('account', '1287540');
   .foot { padding: 36px 28px; background: var(--cream); border-top: 1px solid rgba(14,39,70,0.08); color: var(--muted); font-size: 13px; }
   .foot-inner { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   .foot a:hover { color: var(--coral); }
+
+  /* Short-page additions */
+  html { scroll-behavior: smooth; }
+  .mid-cta { max-width: 360px; margin: 48px auto 0; text-align: center; }
+  .mid-cta .submit-btn { text-decoration: none; }
+  .mid-cta-note { display: block; margin-top: 10px; font-size: 13px; color: var(--muted); letter-spacing: 0.02em; }
+  .mid-cta.light .submit-btn { background: var(--coral); }
+  .mid-cta.light .submit-btn:hover { background: var(--coral-soft); }
+  .mid-cta.light .mid-cta-note { color: rgba(244,235,220,0.7); }
+  .dates-strip { max-width: 900px; margin: 40px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; padding: 18px 24px; background: var(--paper); border: 1px solid rgba(14,39,70,0.08); border-radius: 14px; font-size: 16px; color: var(--navy); text-align: center; }
+  .dates-strip strong { font-weight: 700; }
+  .portrait.before-after { aspect-ratio: 1 / 1; overflow: visible; background: none; box-shadow: none; }
+  .portrait.before-after img { border-radius: 14px; box-shadow: 0 30px 60px -30px rgba(14,39,70,0.3); height: auto; }
+  .portrait.before-after .signature-tag { position: static; display: inline-block; margin-top: 14px; background: none; backdrop-filter: none; padding: 0; }
+  .sticky-cta { display: none; }
+  @media (max-width: 880px) {
+    .sticky-cta { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(249,247,244,0.96); border-top: 1px solid rgba(14,39,70,0.1); box-shadow: 0 -10px 30px -12px rgba(14,39,70,0.25); transform: translateY(110%); transition: transform .25s ease; }
+    .sticky-cta.show { transform: translateY(0); }
+    .sticky-cta .submit-btn { margin: 0; text-decoration: none; }
+    .mid-cta { margin-top: 36px; }
+    body.sticky-on .wla-notif { bottom: calc(84px + env(safe-area-inset-bottom)) !important; transition: bottom .25s ease; }
+  }
 </style>
 </head>
 <body>
@@ -451,40 +473,9 @@ const isLaunchDay = () => {
   }
 };
 
-function UrgencyBanner() {
-  const launchDay = isLaunchDay();
-  return (
-    <div className="urgency-banner" role="alert">
-      <span className="urg-flag"><span className="urg-pulse" aria-hidden="true"></span>&nbsp;Final Call</span>
-      <svg className="urg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><polyline points="12 7 12 12 15.5 14" /></svg>
-      {launchDay ? (
-        <>
-          <span><strong>Starts Today</strong></span>
-          <span className="sep" aria-hidden="true">·</span>
-          <span>Still Time To Join</span>
-        </>
-      ) : (
-        <span><strong>Last Day To Register</strong></span>
-      )}
-    </div>
-  );
-}
-
-function Nav() {
-  return (
-    <nav className="nav">
-      <div className="nav-inner">
-        <a className="brand" href="#">Weight Loss Academy<span className="brand-by">by Anna Wallace</span></a>
-        <div className="nav-links">
-          <a href="#whats-inside">What you get</a>
-          <a href="#schedule">Schedule</a>
-          <a href="#faq">FAQ</a>
-        </div>
-        <a href="#optin" className="nav-cta">Reserve A FREE Place Now! <Arrow /></a>
-      </div>
-    </nav>
-  );
-}
+const focusOptin = () => {
+  setTimeout(() => { const el = document.querySelector('#optin input:not([type=hidden])'); if (el) el.focus({ preventScroll: true }); }, 600);
+};
 
 function Hero() {
   const [vals, setVals] = useState({ first: '', email: '' });
@@ -591,57 +582,6 @@ function Trust() {
   );
 }
 
-function Problem() {
-  return (
-    <section className="problem">
-      <div className="problem-inner">
-        <h2 className="serif">If you're a woman over 45, you've probably noticed<br /><em>everything's changed.</em></h2>
-        <p className="lead-in">The weight that used to come off with a bit of effort now won't budge.<span className="break"> </span>The plans that used to work feel like a punishment.</p>
-        <ul className="signal-list">
-          <li>You're eating less than ever, and the scale isn't moving.</li>
-          <li>The 4pm sugar pull has become non-negotiable.</li>
-          <li>Energy crashes mid-afternoon and again after dinner.</li>
-          <li>You don't quite recognise your own body anymore.</li>
-          <li>You've started so many "Mondays" you've lost count.</li>
-        </ul>
-        <div className="verdict">
-          <p>None of this is laziness. None of it is willpower. It's hormones, blood sugar, and a body that needs a different approach to the one that worked in your thirties.</p>
-          <p>That's exactly what these 5 days are for.</p>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Outcomes() {
-  const items = [
-    { stat: '2–5 lbs',     t: 'Scales shift by day 5',          d: 'Many women notice the scales drop by day 5, largely from reduced bloating and water retention that builds up from processed foods, sugar and inconsistent eating habits.' },
-    { stat: '1–3 days',    t: 'Sugar cravings handled',          d: 'Within the first 1–3 days, the afternoon snacking pull starts to fade and the snack cycle breaks.' },
-    { stat: 'All day',     t: 'Steady, balanced energy',         d: 'No more afternoon crashes or evening energy dips. Feel fuller, clearer, and more in control throughout the day.' },
-    { stat: 'Real food',   t: 'No banned lists',                 d: 'Proper meals built around protein, vegetables and the right carbs at the right time.' },
-    { stat: 'Real life',   t: 'Food you\'ll actually enjoy',     d: 'Flexible meals that work around work, kids, social plans and busy days, without feeling like you\'re "on a diet".' },
-    { stat: '5 days +',    t: 'A reset you can keep going',      d: 'Habits that compound for the next 4 weeks. Not a one-off you start over from on Monday.' },
-  ];
-  return (
-    <section className="outcomes" id="outcomes">
-      <div className="section-head">
-        <span className="eyebrow">What you'll walk away with</span>
-        <h2 className="serif">Your <em>5-day wins.</em></h2>
-        <p>What most women experience by Saturday. Yours might vary but this is what real previous resetters have reported.</p>
-      </div>
-      <div className="outcomes-grid">
-        {items.map((it, i) => (
-          <div className="outcome" key={i}>
-            <div className="stat">{it.stat}</div>
-            <h3>{it.t}</h3>
-            <p>{it.d}</p>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 function Results() {
   const tiles = [
     { name: 'Vicky, 56',  img: '/assets/vicky-before-after.png' },
@@ -730,6 +670,7 @@ function Results() {
         </div>
       </div>
       <p className="results-disclaimer">*Results vary depending on the individual. There is no guarantee of specific results.</p>
+      <MidCTA light />
     </section>
   );
 }
@@ -759,62 +700,12 @@ function Inside() {
           </div>
         ))}
       </div>
-    </section>
-  );
-}
-
-function Why() {
-  const pillars = [
-    { t: 'Built for women over 45',     d: 'Designed around midlife hormones, slower recovery and stubborn middle weight, not a 25-year-old metabolism.' },
-    { t: 'No 1,200-calorie plans',       d: 'You\'ll eat enough to function, sleep and think. Restriction creates rebounds. We\'re doing the opposite.' },
-    { t: 'Real food, no cutting carbs',  d: 'A blood-sugar-friendly plate built around proper meals, not shakes, replacements or "diet versions" of anything.' },
-    { t: 'Coached, not handed a PDF',    d: 'You get live sessions, a Facebook group and a daily check-in. Five days, properly supported.' },
-  ];
-  return (
-    <section className="why">
-      <div className="why-inner">
-        <div className="section-head">
-          <span className="eyebrow">Why this reset is different</span>
-          <h2 className="serif">A 5-day reset that <em>doesn't feel like a diet.</em></h2>
-        </div>
-        <div className="pillar-grid">
-          {pillars.map((p, i) => (
-            <div className="pillar" key={i}>
-              <h3>{p.t}</h3>
-              <p>{p.d}</p>
-            </div>
-          ))}
-        </div>
+      <div className="dates-strip">
+        <div><strong>Mon 4th to Fri 8th January</strong></div>
+        <div>20 to 30 mins live each day</div>
+        <div>Recorded if you miss one</div>
       </div>
-    </section>
-  );
-}
-
-function Schedule() {
-  const days = [
-    { weekday: 'Mon', date: '4th Jan',  label: 'Day 1',     what: 'Reset begins. Live kickoff coaching call and the protocol explained in plain English.' },
-    { weekday: 'Tue', date: '5th Jan',  label: 'Day 2',     what: 'Blood sugar starts to stabilise and the constant sugar cravings begin to quieten down. That intense 4pm pull for snacks starts losing its grip.' },
-    { weekday: 'Wed', date: '6th Jan',  label: 'Day 3',     what: 'Energy feels steadier and more consistent throughout the day. Less crashing, less sluggishness, and more feeling like yourself again.' },
-    { weekday: 'Thu', date: '7th Jan',  label: 'Day 4',     what: 'Bloating starts to settle and you begin feeling lighter, more comfortable, and less puffy in your clothes.' },
-    { weekday: 'Fri', date: '8th Jan',  label: 'Wrap',      what: 'The scales are moving, clothes are fitting better, and you finish the week feeling lighter, more in control, and proud of yourself again.' },
-  ];
-  return (
-    <section className="schedule" id="schedule">
-      <div className="section-head">
-        <span className="eyebrow">Your 5-day Schedule</span>
-        <h2 className="serif">Mon 4th January →<br />Fri 8th January.</h2>
-        <p>Live sessions are recorded. Show up if you can, catch up if you can't.</p>
-      </div>
-      <div className="schedule-grid">
-        {days.map((d, i) => (
-          <div className={'day-card' + (d.prep ? ' prep' : '')} key={i}>
-            <div className="weekday">{d.weekday}</div>
-            <div className="date">{d.date}</div>
-            <div className="label">{d.label}</div>
-            <div className="what">{d.what}</div>
-          </div>
-        ))}
-      </div>
+      <MidCTA />
     </section>
   );
 }
@@ -823,8 +714,8 @@ function Founder() {
   return (
     <section className="founder" id="founder">
       <div className="founder-inner">
-        <div className="portrait">
-          <img src="/assets/anna-portrait.jpg" alt="Anna Wallace" />
+        <div className="portrait before-after">
+          <img src="/assets/anna-before-after-2.jpg" alt="Anna Wallace, before and after" />
           <div className="signature-tag"><span className="name">Anna Wallace</span>BSc Food &amp; Nutrition<br />Registered Associate Nutritionist</div>
         </div>
         <div>
@@ -943,6 +834,7 @@ function Testimonials() {
           ))}
         </div>
       </div>
+      <MidCTA />
     </section>
   );
 }
@@ -952,14 +844,9 @@ function FAQ() {
     { q: 'When does it start, and how much time do I need?', a: 'The reset runs Monday 4th to Friday 8th January. Live sessions are around 20–30 minutes a day, and they\'re recorded so you can catch up if you miss one.' },
     { q: 'Is this actually free? What\'s the catch?',         a: 'Yes, completely free this round (it\'s normally £47). No catch. At the end of the 5 days I\'ll show you what we offer next if you\'d like to keep going, but you\'re not obligated to take it, and the reset stands on its own.' },
     { q: 'I\'m on HRT / perimenopausal / post-menopause. Is this suitable?', a: 'Yes. The whole reset is designed around midlife hormones and the way your body responds in your 40s, 50s and beyond. Speak to your GP if you have a specific medical condition, but the food plan is real food in proper portions, nothing extreme.' },
-    { q: 'I\'m under 45. Can I still join?',                  a: 'Absolutely. The structure works for any woman, but it\'s been specifically designed around the needs of women 45+. If that\'s you, you\'ll feel the difference.' },
-    { q: 'How much weight can I lose?',                       a: 'Many women notice a scale drop, reduced bloating and better energy within the first 5 days. The biggest win though is usually feeling back in control and building momentum again.' },
-    { q: 'Why should I join now instead of later?',           a: 'Because this is the only live free reset we\'ll run this year, with live support, accountability and thousands of women all starting together.' },
     { q: 'I\'m busy / I have to feed a family. Will this work?', a: 'Yes, the recipes are family-friendly, the batch-cook cookbook makes evenings easier. Plus we have no-cook options. The Facebook group is full of women navigating the same.' },
     { q: 'Do I need to count calories or cut out carbs?',     a: 'No to both. You\'ll eat real meals built around protein, vegetables, healthy fats and the right carbs at the right time. No calorie counting, no banned food lists.' },
     { q: 'What if I can\'t make a live session?',             a: 'Every live is recorded and posted in the group within a couple of hours. You can do the whole reset asynchronously if you need to.' },
-    { q: 'Is there exercise involved?',                       a: 'No required exercise. Movement is encouraged, a daily walk is ideal, but this isn\'t a workout programme.' },
-    { q: 'Do I need any equipment or supplements?',           a: 'Just food, water, and 5 days of commitment.' },
   ];
   return (
     <section className="faq" id="faq">
@@ -994,6 +881,38 @@ function BottomCTA() {
   );
 }
 
+function MidCTA({ light }) {
+  return (
+    <div className={'mid-cta' + (light ? ' light' : '')}>
+      <a href="#optin" className="submit-btn" onClick={focusOptin}>Reserve A FREE Place Now! <Arrow /></a>
+      <span className="mid-cta-note">Free · Starts Monday 4th January</span>
+    </div>
+  );
+}
+
+function StickyCTA() {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const onScroll = () => {
+      const hero = document.getElementById('optin');
+      const end = document.querySelector('.bottom-cta');
+      const pastHero = hero && hero.getBoundingClientRect().bottom < 0;
+      const atEnd = end && end.getBoundingClientRect().top < window.innerHeight;
+      const on = Boolean(pastHero && !atEnd);
+      setShow(on);
+      document.body.classList.toggle('sticky-on', on);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+  return (
+    <div className={'sticky-cta' + (show ? ' show' : '')} aria-hidden={!show}>
+      <a href="#optin" className="submit-btn" onClick={focusOptin} tabIndex={show ? 0 : -1}>Reserve A FREE Place <Arrow /></a>
+    </div>
+  );
+}
+
 function Footer() {
   return (
     <footer className="foot">
@@ -1008,7 +927,7 @@ function Footer() {
 }
 
 function App() {
-  return (<><Hero /><Trust /><Results /><Problem /><Outcomes /><Testimonials /><Inside /><Why /><Schedule /><Founder /><FAQ /><BottomCTA /><Footer /></>);
+  return (<><Hero /><Trust /><Results /><Testimonials /><Inside /><Founder /><FAQ /><BottomCTA /><Footer /><StickyCTA /></>);
 }
 
 ReactDOM.createRoot(document.getElementById('root')).render(<App />);
