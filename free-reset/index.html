@@ -611,7 +611,7 @@ function Hero() {
     if (utm.utm_content)  fd.append('fields[utm_content]',  utm.utm_content);
     fd.append('ml-submit', '1');
     fd.append('anticsrf', 'true');
-    fetch('https://assets.mailerlite.com/jsonp/1287540/forms/187163742791796357/subscribe', {
+    fetch('https://assets.mailerlite.com/jsonp/1287540/forms/206225479758251278/subscribe', {
       method: 'POST', body: fd, mode: 'no-cors',
     }).finally(() => {
       if (window.fbq) window.fbq('track', 'Lead', { content_name: 'Free 5 Day Reset', content_category: 'optin' });
