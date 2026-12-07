@@ -52,6 +52,15 @@ const isBonusLive = () => {
 // Cookbook bonus ends at midnight going into 24th December (UK time, GMT in December)
 const BONUS_DEADLINE = Date.parse('2026-12-24T00:00:00Z');
 
+function useBonusTimeLeft() {
+  const [now, setNow] = useState(Date.now());
+  useEffect(() => {
+    const t = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(t);
+  }, []);
+  return BONUS_DEADLINE - now;
+}
+
 function BonusCountdown() {
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
@@ -79,10 +88,23 @@ function BonusCountdown() {
 }
 
 function TopBanner() {
+  const left = useBonusTimeLeft();
+  if (left <= 0) {
+    return (
+      <div className="urgency-banner top-banner" role="note">
+        <span><strong>{isLaunchDay() ? 'Starts today · Still time to join' : 'Starts Monday 4th January'}</strong></span>
+      </div>
+    );
+  }
+  const d = Math.floor(left / 86400000);
+  const h = Math.floor(left / 3600000) % 24;
+  const m = Math.floor(left / 60000) % 60;
+  const sec = Math.floor(left / 1000) % 60;
+  const pad = (n) => String(n).padStart(2, '0');
   return (
-    <div className="urgency-banner top-banner" role="note">
-      <span className="urg-pulse" aria-hidden="true"></span>
-      <span><strong>Less Than 50 Places Left</strong></span>
+    <div className="urgency-banner top-banner" role="timer" aria-live="off">
+      <span><strong><span aria-hidden="true">🎁 </span>Free cookbook bonus ends in</strong></span>
+      <span className="tb-clock">{d}d {pad(h)}h {pad(m)}m {pad(sec)}s</span>
     </div>
   );
 }
@@ -158,7 +180,6 @@ function Hero() {
           {isBonusLive() && (
             <>
               <div className="jh-tick"><span className="jh-bonus">Bonus</span> Join before Christmas Eve for a FREE Weight Loss Cookbook</div>
-              <BonusCountdown />
             </>
           )}
 
