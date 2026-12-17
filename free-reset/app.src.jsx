@@ -52,13 +52,16 @@ const isBonusLive = () => {
 // Cookbook bonus ends at midnight going into 24th December (UK time, GMT in December)
 const BONUS_DEADLINE = Date.parse('2026-12-24T00:00:00Z');
 
+// Starts as null so the pre-rendered HTML and the first browser render match;
+// the real time fills in straight after the page loads.
 function useBonusTimeLeft() {
-  const [now, setNow] = useState(Date.now());
+  const [now, setNow] = useState(null);
   useEffect(() => {
+    setNow(Date.now());
     const t = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(t);
   }, []);
-  return BONUS_DEADLINE - now;
+  return now === null ? null : BONUS_DEADLINE - now;
 }
 
 function BonusCountdown() {
@@ -89,7 +92,7 @@ function BonusCountdown() {
 
 function TopBanner() {
   const left = useBonusTimeLeft();
-  if (left <= 0) {
+  if (left !== null && left <= 0) {
     return (
       <div className="urgency-banner top-banner" role="note">
         <span><strong>{isLaunchDay() ? 'Starts today · Still time to join' : 'Starts Monday 4th January'}</strong></span>
@@ -100,12 +103,12 @@ function TopBanner() {
   const h = Math.floor(left / 3600000) % 24;
   const m = Math.floor(left / 60000) % 60;
   const sec = Math.floor(left / 1000) % 60;
-  const pad = (n) => String(n).padStart(2, '0');
+  const pad = (n) => (left === null ? '--' : String(n).padStart(2, '0'));
   return (
     <div className="urgency-banner top-banner" role="timer" aria-live="off">
       <span><strong><span aria-hidden="true">🎁 </span>Free cookbook bonus ends in</strong></span>
       <span className="tb-clock">
-        <span className="tb-unit"><b>{d}</b>{d === 1 ? 'day' : 'days'}</span>
+        <span className="tb-unit"><b>{left === null ? '--' : d}</b>{d === 1 ? 'day' : 'days'}</span>
         <span className="tb-unit"><b>{pad(h)}</b>hrs</span>
         <span className="tb-unit"><b>{pad(m)}</b>mins</span>
         <span className="tb-unit"><b>{pad(sec)}</b>secs</span>
@@ -184,7 +187,7 @@ function Hero() {
           <div className="jh-tick">5 day fat loss meal plan: breakfast, lunch and dinner sorted</div>
           {isBonusLive() && (
             <>
-              <div className="jh-tick"><span className="jh-bonus">Bonus</span> Join before Christmas Eve for a FREE Weight Loss Cookbook</div>
+              <div className="jh-tick" data-bonus><span className="jh-bonus">Bonus</span> Join before Christmas Eve for a FREE Weight Loss Cookbook</div>
             </>
           )}
 
@@ -217,7 +220,7 @@ function Hero() {
 
       <div className="jh-image-wrap">
         <div className="jh-image">
-          <img src="/assets/anna-before-after-hero.jpg" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" fetchpriority="high" decoding="async" />
+          <img src="/assets/web/anna-before-after-hero.webp" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" fetchpriority="high" decoding="async" />
           <span className="ba-label before">Before</span>
           <span className="ba-label after">After</span>
         </div>
@@ -245,18 +248,18 @@ function Trust() {
 
 function Results() {
   const tiles = [
-    { name: 'Vicky, 56',  img: '/assets/vicky-before-after.png' },
-    { name: 'Laura, 52',  img: '/assets/jill-before-after.jpg' },
-    { name: 'Ruth, 54',   img: '/assets/ruth-before-after.jpg' },
-    { name: 'Barbara, 58', img: '/assets/barbara-before-after.png' },
-    { name: 'Member, 5',  img: '/assets/member-05-before-after.png' },
-    { name: 'Member, 6',  img: '/assets/member-06-before-after.png' },
-    { name: 'Member, 7',  img: '/assets/member-07-before-after.png' },
-    { name: 'Member, 8',  img: '/assets/member-08-before-after.jpeg' },
-    { name: 'Member, 9',  img: '/assets/member-09-before-after.png' },
-    { name: 'Member, 10', img: '/assets/member-10-before-after.png' },
-    { name: 'Member, 11', img: '/assets/member-11-before-after.png' },
-    { name: 'Member, 12', img: '/assets/member-12-before-after.png' },
+    { name: 'Vicky, 56',  img: '/assets/web/vicky-before-after.webp' },
+    { name: 'Laura, 52',  img: '/assets/web/jill-before-after.webp' },
+    { name: 'Ruth, 54',   img: '/assets/web/ruth-before-after.webp' },
+    { name: 'Barbara, 58', img: '/assets/web/barbara-before-after.webp' },
+    { name: 'Member, 5',  img: '/assets/web/member-05-before-after.webp' },
+    { name: 'Member, 6',  img: '/assets/web/member-06-before-after.webp' },
+    { name: 'Member, 7',  img: '/assets/web/member-07-before-after.webp' },
+    { name: 'Member, 8',  img: '/assets/web/member-08-before-after.webp' },
+    { name: 'Member, 9',  img: '/assets/web/member-09-before-after.webp' },
+    { name: 'Member, 10', img: '/assets/web/member-10-before-after.webp' },
+    { name: 'Member, 11', img: '/assets/web/member-11-before-after.webp' },
+    { name: 'Member, 12', img: '/assets/web/member-12-before-after.webp' },
   ];
 
   const trackRef = React.useRef(null);
@@ -354,7 +357,7 @@ function Inside() {
       <div className="inside-grid">
         {items.map((it, i) => (
           <div className="feat" key={i}>
-            {it.bonus && isBonusLive() && <span className="bonus-pill">Bonus · Join before 24th Dec</span>}
+            {it.bonus && isBonusLive() && <span className="bonus-pill" data-bonus>Bonus · Join before 24th Dec</span>}
             <div className="ic">{it.ic}</div>
             <h3>{it.t}</h3>
             <p>{it.d}</p>
@@ -371,7 +374,7 @@ function Founder() {
     <section className="founder" id="founder">
       <div className="founder-inner">
         <div className="portrait">
-          <img src="/assets/anna-portrait.jpg" alt="Anna Wallace" />
+          <img src="/assets/web/anna-portrait.webp" alt="Anna Wallace" />
           <div className="signature-tag"><span className="name">Anna Wallace</span>BSc Food &amp; Nutrition<br />Registered Associate Nutritionist</div>
         </div>
         <div>
@@ -588,4 +591,4 @@ function App() {
   return (<><TopBanner /><Hero /><Trust /><Results /><Testimonials /><Inside /><Founder /><FAQ /><BottomCTA /><Footer /><StickyCTA /></>);
 }
 
-ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+ReactDOM.hydrateRoot(document.getElementById('root'), <App />);

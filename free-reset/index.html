@@ -4,7 +4,11 @@
 <meta charset="utf-8" />
 <link rel="preload" as="script" href="/assets/vendor/react-18.3.1.production.min.js" />
 <link rel="preload" as="script" href="/assets/vendor/react-dom-18.3.1.production.min.js" />
-<link rel="preload" as="image" href="/assets/anna-before-after-hero.jpg" fetchpriority="high" />
+<link rel="preload" as="image" href="/assets/web/anna-before-after-hero.webp" type="image/webp" fetchpriority="high" />
+<script>
+  // Hide the cookbook bonus straight away once it has ended (before the page scripts run)
+  if (Date.now() >= Date.parse('2026-12-24T00:00:00Z')) document.documentElement.className += ' bonus-over';
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Free 5 Day Fat Loss Reset · Women Over 45 — Weight Loss Academy</title>
 <meta name="description" content="A free 5 day fat loss reset designed for women over 45. Live coaching, daily check-ins, batch cook bonus and a private Facebook group. Starts Monday 4th January." />
@@ -65,9 +69,12 @@ ml('account', '1287540');
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
 
 <style id="page-styles">
+  .bonus-over [data-bonus] { display: none !important; }
   :root {
     --navy: #003060; --navy-deep: #00244a;
     --coral: #F79F83; --coral-soft: #F9B39E;
@@ -527,7 +534,7 @@ ml('account', '1287540');
 </style>
 </head>
 <body>
-<div id="root"></div>
+<div id="root"><div class="urgency-banner top-banner" role="timer" aria-live="off"><span><strong><span aria-hidden="true">🎁 </span>Free cookbook bonus ends in</strong></span><span class="tb-clock"><span class="tb-unit"><b>--</b>days</span><span class="tb-unit"><b>--</b>hrs</span><span class="tb-unit"><b>--</b>mins</span><span class="tb-unit"><b>--</b>secs</span></span></div><section class="jhero" id="optin"><div class="jh-copy"><h1 class="jh-h1">The January 5 Day<br/><span>Fat Loss Reset</span></h1><div class="jh-start"><span class="jh-start-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><line x1="3" y1="10" x2="21" y2="10"></line><line x1="8" y1="3" x2="8" y2="7"></line><line x1="16" y1="3" x2="16" y2="7"></line></svg></span><span><strong>Starts Monday 4th January</strong></span></div><ul class="jh-promises"><li><span class="jh-mark">✦</span><span><strong>Lose up to 5 pounds</strong> of festive weight in 5 days</span></li><li><span class="jh-mark">✦</span><span><strong>Say goodbye</strong> to post-Christmas sugar cravings</span></li><li><span class="jh-mark">✦</span><span><strong>Ditch the bloat</strong> and start 2027 feeling lighter</span></li></ul><div class="jh-card"><div class="jh-line">Normally <s>£47</s>, <em>FREE this round</em></div><div class="jh-tick">5 day fat loss meal plan: breakfast, lunch and dinner sorted</div><div class="jh-tick" data-bonus="true"><span class="jh-bonus">Bonus</span> Join before Christmas Eve for a FREE Weight Loss Cookbook</div><form novalidate="" class="jh-form"><input type="hidden" name="fields[utm_source]" readonly="" value=""/><input type="hidden" name="fields[utm_medium]" readonly="" value=""/><input type="hidden" name="fields[utm_campaign]" readonly="" value=""/><input type="hidden" name="fields[utm_content]" readonly="" value=""/><div class="field"><label>First Name</label><input class="" placeholder="Your first name" value=""/></div><div class="field"><label>Email Address</label><input type="email" class="" placeholder="you@example.com" value=""/></div><button class="submit-btn" type="submit">Reserve My FREE Place <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></button></form><p class="jh-reassure"><span aria-hidden="true">🔒</span> Free. No card needed. Unsubscribe anytime.</p><div class="jh-proof"><span class="jh-proof-stars" aria-label="5 stars">★★★★★</span><span class="jh-proof-quote">&quot;I&#x27;ve lost 7lbs. I am sooo thrilled.&quot;</span><span class="jh-proof-name">Betty, past resetter</span></div></div></div><div class="jh-image-wrap"><div class="jh-image"><img src="/assets/web/anna-before-after-hero.webp" alt="Anna Wallace, founder of The Weight Loss Academy, before and after" fetchpriority="high" decoding="async"/><span class="ba-label before">Before</span><span class="ba-label after">After</span></div><div class="jh-cred"><div class="jh-cred-lab">Led by</div><div class="jh-cred-name">Anna Wallace</div><div class="jh-cred-sub">BSc Food &amp; Nutrition<br/>Registered Associate Nutritionist</div></div></div></section><div class="trust"><div class="trust-inner"><div class="trust-item"><div class="num">50,000+</div><div class="lab">WOMEN SUPPORTED</div></div><div class="trust-item"><div class="num">10 yrs</div><div class="lab">CLINICAL PRACTICE</div></div><div class="trust-item"><div class="num">4.9 ★</div><div class="lab">MEMBER RATING</div></div></div></div><section class="results" id="why-wla"><div class="section-head"><span class="eyebrow">Real results from real WLA women</span><h2 class="serif">See why so many women <em>live by the WLA.</em></h2></div><div class="results-carousel"><button class="results-nav prev" disabled="" aria-label="Previous results">‹</button><div class="results-track"><div class="results-tile"><img src="/assets/web/vicky-before-after.webp" alt="Before and after of Vicky, 56" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/jill-before-after.webp" alt="Before and after of Laura, 52" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/ruth-before-after.webp" alt="Before and after of Ruth, 54" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/barbara-before-after.webp" alt="Before and after of Barbara, 58" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-05-before-after.webp" alt="Before and after of Member, 5" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-06-before-after.webp" alt="Before and after of Member, 6" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-07-before-after.webp" alt="Before and after of Member, 7" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-08-before-after.webp" alt="Before and after of Member, 8" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-09-before-after.webp" alt="Before and after of Member, 9" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-10-before-after.webp" alt="Before and after of Member, 10" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-11-before-after.webp" alt="Before and after of Member, 11" loading="lazy" decoding="async"/></div><div class="results-tile"><img src="/assets/web/member-12-before-after.webp" alt="Before and after of Member, 12" loading="lazy" decoding="async"/></div></div><button class="results-nav next" disabled="" aria-label="Next results">›</button><div class="results-dots" role="tablist"><button class="results-dot active" aria-label="Go to page 1"></button></div></div><p class="results-disclaimer">*Results vary depending on the individual. There is no guarantee of specific results.</p><div class="mid-cta light"><a href="#optin" class="submit-btn">Reserve My FREE Place <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></a><span class="mid-cta-note">Free · Starts Monday 4th January</span></div></section><section class="testimonials" id="results"><div class="section-head"><h2 class="serif">Real women, <em>real results.</em></h2><p>Straight from past rounds of the reset.</p></div><div class="t-carousel"><button class="t-nav prev" disabled="" aria-label="Previous testimonials">‹</button><div class="t-track"><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Lost 7 lbs · ½&quot; hips, ½&quot; waist, 1&quot; bust</div></div><p class="t-quote">&quot;<!-- -->I jumped on the scales this morning — I&#x27;ve lost 7lbs. I am sooo thrilled. I&#x27;ve lost ½ inch from my hips, ½ inch from my waist and 1 inch from my boobs! I&#x27;ve got into winter clothes that were very snug last year and up a notch on my jeans belt. On top of that I am getting more sleep and good quality sleep — who knew I could be a morning person! I&#x27;ve got more energy and I feel like I have a new lease of life. Absolutely amazing.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">B</div><div class="t-name">Betty Wright</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Lost 7 lbs</div></div><p class="t-quote">&quot;<!-- -->I can&#x27;t believe it — I have lost 7lb. I am so amazed considering how my first day went.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">S</div><div class="t-name">Sharon Nesbitt</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Lost 5 lbs · Sweet cravings handled</div></div><p class="t-quote">&quot;<!-- -->I&#x27;ve always been the chubby one. My sisters used to make me be Pumbaa if we played Lion King together. WLA has given me the motivation to lose weight for good without being on a &quot;diet&quot; for the rest of my life. I am learning more about food and my children are learning from me and making healthy choices. 5lbs down this week — and I learnt I can satisfy my sweet cravings with something healthy and not full of sugar.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">H</div><div class="t-name">Holly Heather</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Lost 4 lbs · Beat the wine-o&#x27;clock demons</div></div><p class="t-quote">&quot;<!-- -->4lbs off in total. I&#x27;ve waited and dreamed of this start for months after failing in the usual slimming groups. Last night I had to fight the demons — it was cold, the fire was lit, and that&#x27;s when I normally have a glass of wine. But I made a hot water with lemon and woke up feeling quite smug about my choices.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">D</div><div class="t-name">Denise Hamilton</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Lost 2.5 lbs · 4.5 inches off</div></div><p class="t-quote">&quot;<!-- -->I&#x27;m 2.5lbs less, but from my waist I have lost 2 inches, from my hips 1 inch and my thighs 1.5 inches. I call that a massive win over 5 days. You have really smashed it with this reset.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">M</div><div class="t-name">Mary Moane</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Lost 2 lbs · No Diet Coke, less cravings</div></div><p class="t-quote">&quot;<!-- -->I&#x27;ve lost 2lb which I&#x27;m soooooo happy with. Normally I struggle to lose half a pound a week when I try really hard. My big win — I&#x27;ve had no Diet Coke. Normally I have at least one a day. Less cravings, much more control, and I&#x27;m feeling so much better in myself.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">J</div><div class="t-name">Jo Allen</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Dress taken in 4 inches</div></div><p class="t-quote">&quot;<!-- -->I&#x27;m so happy I could cry. I&#x27;m off to a masquerade ball next weekend and I needed to get my new dress taken up a few inches — but I&#x27;ve also had to get my dress taken in 4 inches! I haven&#x27;t a clue what I weigh because I&#x27;m not going to be defined by numbers on a scale — but I FEEL AMAZING right now.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">L</div><div class="t-name">Lorraine Carroll</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Walked straight past the sweets</div></div><p class="t-quote">&quot;<!-- -->For the very, and I mean very first time in my whole life I walked past the sweets, cakes and bread sections in the supermarket. That&#x27;s the best achievement for me as I always had to buy those just &quot;in case&quot;. I have tried everything on this planet before and nothing worked — this works.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">J</div><div class="t-name">Joanna Harvey</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Healthier family habits, no shame</div></div><p class="t-quote">&quot;<!-- -->I&#x27;m inspired about taking accountability but without the shame of not managing to follow strict diets. The WLA plan doesn&#x27;t just work for me, it works for my family too — and I love sharing a healthier way of life with my wee boys.<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">F</div><div class="t-name">Fiona Embleton</div></div></div><div class="t-card"><div class="t-head"><div class="t-stars">★★★★★</div><div class="t-result">Better sleep · Confidence boost</div></div><p class="t-quote">&quot;<!-- -->It has done me the power of good. Sleep patterns improved, my colleagues have mentioned I seem more relaxed. I wore a skirt and top to a function yesterday that hadn&#x27;t fitted in months — felt and looked good. Massive confidence boost. I will be watching from the sidelines — the best thing I did was joining the WLA Academy 4 years ago!<!-- -->&quot;</p><div class="t-meta"><div class="t-avatar">K</div><div class="t-name">Kathy Roberts</div></div></div></div><button class="t-nav next" disabled="" aria-label="Next testimonials">›</button><div class="t-dots" role="tablist"><button class="t-dot active" aria-label="Go to page 1"></button></div></div><div class="mid-cta"><a href="#optin" class="submit-btn">Reserve My FREE Place <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></a><span class="mid-cta-note">Free · Starts Monday 4th January</span></div></section><section class="inside" id="whats-inside"><div class="section-head"><span class="eyebrow">What you get when you register</span><h2 class="serif">See <em>your first few pounds</em> gone in 5 days.</h2><p>Real coaching, a proven food plan and the structure to break the sugar cycle, shift the scale and walk into the following Monday already winning.</p></div><div class="inside-grid"><div class="feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"></path><path d="M4 4v13a3 3 0 0 0 3 3"></path></svg></div><h3>5 Day Reset Protocol Guide</h3><p>Your exact eating rhythm, macro balance and meal structure for the 5 days. Designed to cut sugar cravings within 72 hours and put real fat loss on the scale by Day 5.</p></div><div class="feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3" fill="currentColor"></circle></svg></div><h3>Live Daily Coaching</h3><p>Show up each day for a short live session with me. Q&amp;A, mindset, the day&#x27;s focus, and how to handle the inevitable wobble.</p></div><div class="feat"><span class="bonus-pill" data-bonus="true">Bonus · Join before 24th Dec</span><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12a4 4 0 1 1 2-7.5A4 4 0 0 1 16 4.5 4 4 0 1 1 18 12v6H6z"></path><path d="M6 18h12"></path></svg></div><h3>The WLA Weight Loss Cookbook</h3><p>Simple batch-cooked meals designed to save time, reduce temptation, and make weight loss easier to stick to.</p></div><div class="feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.14 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.77-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22c4.78-.8 8.43-4.94 8.43-9.94Z"></path></svg></div><h3>Private Facebook Group</h3><p>Real-time support, the other women in your cohort, and a place to ask the questions you&#x27;ve been Googling at 11pm.</p></div><div class="feat"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"></rect><polyline points="8 12.5 11 15.5 16 9.5"></polyline></svg></div><h3>Daily Check-Ins</h3><p>Daily accountability to keep you focused, consistent, and following through. Five days of support, momentum, and staying on track with your goals.</p></div></div><div class="mid-cta"><a href="#optin" class="submit-btn">Reserve My FREE Place <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></a><span class="mid-cta-note">Free · Starts Monday 4th January</span></div></section><section class="founder" id="founder"><div class="founder-inner"><div class="portrait"><img src="/assets/web/anna-portrait.webp" alt="Anna Wallace"/><div class="signature-tag"><span class="name">Anna Wallace</span>BSc Food &amp; Nutrition<br/>Registered Associate Nutritionist</div></div><div><h2 class="serif"><span class="founder-intro">Hi, I&#x27;m Anna</span>I&#x27;ve been stuck in the <em>dieting cycle</em> too.</h2><div class="body"><p>I&#x27;m Anna Wallace, founder of The Weight Loss Academy, where we&#x27;re transforming how women lose weight, boost energy and regain confidence, without low-calorie diets or restrictive plans.</p><p>My personal journey into health coaching started much like many of the women I now work with. I used to be trapped in a relentless dieting cycle, starting new diets every Monday, taking laxatives to lose weight, stepping on the scale every day, and struggling with emotional eating. My weight was constantly fluctuating and I felt like I had no control.</p><p>I went on to study Food and Nutrition at Ulster University in Northern Ireland. Over the years I transformed my relationship with food, lost weight, and have maintained it, even after pregnancy.</p><p>As a Registered Associate Nutritionist, I&#x27;ve combined my expertise with my personal experience to help over <strong>50,000 women</strong> worldwide break free from restrictive dieting and get amazing results.</p><p>This round of the 5 Day Reset is free, and I&#x27;d love you to join me.</p></div><div class="signature">Anna x</div></div></div></section><section class="faq" id="faq"><div class="faq-inner"><div class="section-head"><span class="eyebrow">Questions, answered</span><h2 class="serif">Everything you need to know.</h2></div><div class="faq-list"><details class="faq-item"><summary>When does it start, and how much time do I need?</summary><p>The reset runs Monday 4th to Friday 8th January. Live sessions are around 20–30 minutes a day, and they&#x27;re recorded so you can catch up if you miss one.</p></details><details class="faq-item"><summary>Is this actually free? What&#x27;s the catch?</summary><p>Yes, completely free this round (it&#x27;s normally £47). No catch. At the end of the 5 days I&#x27;ll show you what we offer next if you&#x27;d like to keep going, but you&#x27;re not obligated to take it, and the reset stands on its own.</p></details><details class="faq-item"><summary>I&#x27;m on HRT / perimenopausal / post-menopause. Is this suitable?</summary><p>Yes. The whole reset is designed around midlife hormones and the way your body responds in your 40s, 50s and beyond. Speak to your GP if you have a specific medical condition, but the food plan is real food in proper portions, nothing extreme.</p></details><details class="faq-item"><summary>I&#x27;m busy / I have to feed a family. Will this work?</summary><p>Yes, the recipes are family-friendly, the batch-cook cookbook makes evenings easier. Plus we have no-cook options. The Facebook group is full of women navigating the same.</p></details><details class="faq-item"><summary>Do I need to count calories or cut out carbs?</summary><p>No to both. You&#x27;ll eat real meals built around protein, vegetables, healthy fats and the right carbs at the right time. No calorie counting, no banned food lists.</p></details><details class="faq-item"><summary>What if I can&#x27;t make a live session?</summary><p>Every live is recorded and posted in the group within a couple of hours. You can do the whole reset asynchronously if you need to.</p></details></div></div></section><section class="bottom-cta"><div class="bottom-cta-inner"><span class="doors-pill">Doors close Sun 3rd January · Limited spaces</span><h2 class="serif">Come and reset with us, <em>4th–8th January.</em></h2><p>Free this round. Real coaching. A proper structure to break the sugar cycle and feel like yourself again in 5 days.</p><a href="#optin" class="submit-btn" style="text-decoration:none">Reserve My FREE Place <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></a></div></section><footer class="foot"><div class="foot-inner"><div>© 2026 The Weight Loss Academy. All rights reserved.</div><div style="display:flex;gap:24px"><a href="https://www.wearewla.com/privacy-policy" target="_blank" rel="noopener">Privacy</a><a href="https://www.wearewla.com/terms-of-service" target="_blank" rel="noopener">Terms</a><a href="mailto:support@theweightloss-academy.com">Contact</a></div></div></footer><div class="sticky-cta" aria-hidden="true"><a href="#optin" class="submit-btn" tabindex="-1">Reserve My FREE Place <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="13 6 19 12 13 18"></polyline></svg></a></div></div><!-- /root -->
 
 <script src="/assets/vendor/react-18.3.1.production.min.js"></script>
 <script src="/assets/vendor/react-dom-18.3.1.production.min.js"></script>
@@ -721,12 +728,13 @@ const isBonusLive = () => {
 };
 const BONUS_DEADLINE = Date.parse('2026-12-24T00:00:00Z');
 function useBonusTimeLeft() {
-  const [now, setNow] = useState(Date.now());
+  const [now, setNow] = useState(null);
   useEffect(() => {
+    setNow(Date.now());
     const t = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(t);
   }, []);
-  return BONUS_DEADLINE - now;
+  return now === null ? null : BONUS_DEADLINE - now;
 }
 function BonusCountdown() {
   const [now, setNow] = useState(Date.now());
@@ -761,7 +769,7 @@ function BonusCountdown() {
 }
 function TopBanner() {
   const left = useBonusTimeLeft();
-  if (left <= 0) {
+  if (left !== null && left <= 0) {
     return React.createElement("div", {
       className: "urgency-banner top-banner",
       role: "note"
@@ -771,7 +779,7 @@ function TopBanner() {
   const h = Math.floor(left / 3600000) % 24;
   const m = Math.floor(left / 60000) % 60;
   const sec = Math.floor(left / 1000) % 60;
-  const pad = n => String(n).padStart(2, '0');
+  const pad = n => left === null ? '--' : String(n).padStart(2, '0');
   return React.createElement("div", {
     className: "urgency-banner top-banner",
     role: "timer",
@@ -782,7 +790,7 @@ function TopBanner() {
     className: "tb-clock"
   }, React.createElement("span", {
     className: "tb-unit"
-  }, React.createElement("b", null, d), d === 1 ? 'day' : 'days'), React.createElement("span", {
+  }, React.createElement("b", null, left === null ? '--' : d), d === 1 ? 'day' : 'days'), React.createElement("span", {
     className: "tb-unit"
   }, React.createElement("b", null, pad(h)), "hrs"), React.createElement("span", {
     className: "tb-unit"
@@ -916,7 +924,8 @@ function Hero() {
   }, "Normally ", React.createElement("s", null, "\xA347"), ", ", React.createElement("em", null, "FREE this round")), React.createElement("div", {
     className: "jh-tick"
   }, "5 day fat loss meal plan: breakfast, lunch and dinner sorted"), isBonusLive() && React.createElement(React.Fragment, null, React.createElement("div", {
-    className: "jh-tick"
+    className: "jh-tick",
+    "data-bonus": true
   }, React.createElement("span", {
     className: "jh-bonus"
   }, "Bonus"), " Join before Christmas Eve for a FREE Weight Loss Cookbook")), React.createElement("form", {
@@ -980,7 +989,7 @@ function Hero() {
   }, React.createElement("div", {
     className: "jh-image"
   }, React.createElement("img", {
-    src: "/assets/anna-before-after-hero.jpg",
+    src: "/assets/web/anna-before-after-hero.webp",
     alt: "Anna Wallace, founder of The Weight Loss Academy, before and after",
     fetchpriority: "high",
     decoding: "async"
@@ -1026,40 +1035,40 @@ function Trust() {
 function Results() {
   const tiles = [{
     name: 'Vicky, 56',
-    img: '/assets/vicky-before-after.png'
+    img: '/assets/web/vicky-before-after.webp'
   }, {
     name: 'Laura, 52',
-    img: '/assets/jill-before-after.jpg'
+    img: '/assets/web/jill-before-after.webp'
   }, {
     name: 'Ruth, 54',
-    img: '/assets/ruth-before-after.jpg'
+    img: '/assets/web/ruth-before-after.webp'
   }, {
     name: 'Barbara, 58',
-    img: '/assets/barbara-before-after.png'
+    img: '/assets/web/barbara-before-after.webp'
   }, {
     name: 'Member, 5',
-    img: '/assets/member-05-before-after.png'
+    img: '/assets/web/member-05-before-after.webp'
   }, {
     name: 'Member, 6',
-    img: '/assets/member-06-before-after.png'
+    img: '/assets/web/member-06-before-after.webp'
   }, {
     name: 'Member, 7',
-    img: '/assets/member-07-before-after.png'
+    img: '/assets/web/member-07-before-after.webp'
   }, {
     name: 'Member, 8',
-    img: '/assets/member-08-before-after.jpeg'
+    img: '/assets/web/member-08-before-after.webp'
   }, {
     name: 'Member, 9',
-    img: '/assets/member-09-before-after.png'
+    img: '/assets/web/member-09-before-after.webp'
   }, {
     name: 'Member, 10',
-    img: '/assets/member-10-before-after.png'
+    img: '/assets/web/member-10-before-after.webp'
   }, {
     name: 'Member, 11',
-    img: '/assets/member-11-before-after.png'
+    img: '/assets/web/member-11-before-after.webp'
   }, {
     name: 'Member, 12',
-    img: '/assets/member-12-before-after.png'
+    img: '/assets/web/member-12-before-after.webp'
   }];
   const trackRef = React.useRef(null);
   const [page, setPage] = React.useState(0);
@@ -1197,7 +1206,8 @@ function Inside() {
     className: "feat",
     key: i
   }, it.bonus && isBonusLive() && React.createElement("span", {
-    className: "bonus-pill"
+    className: "bonus-pill",
+    "data-bonus": true
   }, "Bonus \xB7 Join before 24th Dec"), React.createElement("div", {
     className: "ic"
   }, it.ic), React.createElement("h3", null, it.t), React.createElement("p", null, it.d)))), React.createElement(MidCTA, null));
@@ -1211,7 +1221,7 @@ function Founder() {
   }, React.createElement("div", {
     className: "portrait"
   }, React.createElement("img", {
-    src: "/assets/anna-portrait.jpg",
+    src: "/assets/web/anna-portrait.webp",
     alt: "Anna Wallace"
   }), React.createElement("div", {
     className: "signature-tag"
@@ -1500,7 +1510,7 @@ function Footer() {
 function App() {
   return React.createElement(React.Fragment, null, React.createElement(TopBanner, null), React.createElement(Hero, null), React.createElement(Trust, null), React.createElement(Results, null), React.createElement(Testimonials, null), React.createElement(Inside, null), React.createElement(Founder, null), React.createElement(FAQ, null), React.createElement(BottomCTA, null), React.createElement(Footer, null), React.createElement(StickyCTA, null));
 }
-ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(App, null));
+ReactDOM.hydrateRoot(document.getElementById('root'), React.createElement(App, null));
 </script>
 </body>
 </html>
