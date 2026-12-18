@@ -1200,6 +1200,7 @@ function Hero() {
           <div className="hero-offer-app">Instant access to the WLA App</div>
           <div className="hero-offer-app hero-offer-bonus"><span className="bonus-tag">Bonus</span> FREE access to the 21 Day Fat Loss Reset</div>
           <div className="hero-offer-line-3">(normally <s>£197</s>, today only <strong>£97</strong>)</div>
+          <div className="hero-offer-limit">Limited places available</div>
         </div>
         <div className="hero-cta-row">
           <CTAButtons size="compact" />
@@ -2159,11 +2160,39 @@ function VideoTestimonials() {
 
 function Limited() {
   return (
-    <section className="limited" style={{ paddingTop: 48, paddingBottom: 48 }}>
+    <section className="limited" style={{ paddingTop: 56, paddingBottom: 56 }}>
       <div className="limited-inner">
         <div className="limited-head">
-          <h2 className="serif">Only £97, plus<br/><em>6 extra months FREE.</em></h2>
-          <p className="lead"><strong>One payment, no subscription.</strong> Instant access from today.</p>
+          <h2 className="serif">Limited Places Available For<br/><em>January Challenge.</em></h2>
+          <p className="lead">Once these places are gone, the promo ends and pricing returns to standard.</p>
+        </div>
+
+        <div className="limited-cards">
+          <div className="limited-card warn">
+            <div className="card-tag">Once Places Fill</div>
+            <h3>This exact offer disappears</h3>
+            <ul>
+              <li>£97 January pricing disappears</li>
+              <li>Pricing returns to standard</li>
+              <li>The 6 extra months FREE bonus ends</li>
+            </ul>
+          </div>
+          <div className="limited-card win">
+            <div className="card-tag">January Challenge Members Lock In</div>
+            <h3>The full <em>January Promo</em></h3>
+            <ul>
+              <li>The 8 Week January Challenge</li>
+              <li>6 extra months of access FREE</li>
+              <li>The WLA app, meal guides, recipes &amp; coaching</li>
+              <li>FREE access to the 21 Day Fat Loss Reset</li>
+              <li>Lowest price for joining The January Challenge</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="limited-closing">
+          <p><strong>The women who actually transform</strong> are usually the women who stay connected to coaching, accountability and a community that keeps them going.</p>
+          <p>This isn't about starting another diet. It's about finally having the structure, support and tools to lose the weight in 8 weeks <em>and</em> learn how to keep it off for the months ahead.</p>
         </div>
       </div>
     </section>
@@ -2265,7 +2294,7 @@ function FinalCTA() {
   return (
     <section className="final-cta" style={{ paddingTop: 56 }}>
       <div className="final-cta-inner">
-        <div className="founding-tag" style={{ marginBottom: 18 }}>£97 · 6 Extra Months FREE</div>
+        <div className="founding-tag" style={{ marginBottom: 18 }}>£97 · 6 Extra Months FREE · Limited Places</div>
         <h2 className="serif">This January,<br/><em>you won't be doing it alone.</em></h2>
         <p>Eight weeks from Monday 11th January, with the app, the meal guides and the coaching in your hands <strong>from today.</strong> One payment of <strong>£97</strong>, plus <strong>6 extra months of access FREE.</strong></p>
         <div className="final-buttons">
