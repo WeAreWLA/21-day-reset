@@ -16,7 +16,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>WLA 8 Week January Challenge · The Weight Loss &amp; Lifestyle Academy</title>
-<meta name="description" content="Join the WLA 8 Week January Challenge. Lose up to a stone in 8 weeks, feel confident in your clothes and take back control around food, without miserable diets. Black Friday price: £37 one-off (normally £197). Join today and get instant access to the WLA app, meal guides, recipes and coaching, so you start before January even begins." />
+<meta name="description" content="Join the WLA 8 Week January Challenge. Lose up to a stone in 8 weeks, feel confident in your clothes and take back control around food, without miserable diets. Now £97 one-off (the challenge is normally £197), plus extra months of access FREE (a year's access is normally £297). Join today and get instant access to the WLA app, meal guides, recipes and coaching, so you start before January even begins." />
 
 <!-- Open Graph / Social share preview -->
 <meta property="og:type" content="website" />
@@ -27,7 +27,7 @@
 <link rel="canonical" href="https://join.wearewla.com/janchallenge" />
 <meta name="robots" content="noindex, follow" />
 <meta property="og:title" content="WLA 8 Week January Challenge" />
-<meta property="og:description" content="Lose up to a stone in 8 weeks with the WLA 8 Week January Challenge. Black Friday price: £37 one-off (normally £197). Instant access to the WLA app, meal guides and coaching from the day you join." />
+<meta property="og:description" content="Lose up to a stone in 8 weeks with the WLA 8 Week January Challenge. Now £97 one-off (the challenge is normally £197), plus extra months of access FREE (a year's access is normally £297). Instant access to the WLA app, meal guides and coaching from the day you join." />
 <meta property="og:image" content="https://join.wearewla.com/assets/anna-before-after.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -35,7 +35,7 @@
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="WLA 8 Week January Challenge" />
-<meta name="twitter:description" content="Lose up to a stone in 8 weeks with the WLA 8 Week January Challenge. Black Friday price: £37 one-off (normally £197). Instant access to the WLA app, meal guides and coaching from the day you join." />
+<meta name="twitter:description" content="Lose up to a stone in 8 weeks with the WLA 8 Week January Challenge. Now £97 one-off (the challenge is normally £197), plus extra months of access FREE (a year's access is normally £297). Instant access to the WLA app, meal guides and coaching from the day you join." />
 <meta name="twitter:image" content="https://join.wearewla.com/assets/anna-before-after.png" />
 
 <!-- Google Analytics 4 -->
@@ -708,6 +708,23 @@ src="https://www.facebook.com/tr?id=1159782482636500&ev=PageView&noscript=1"
   .explainer .pull { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 21px; line-height: 1.5; color: var(--navy); margin: 28px 0; padding: 22px 28px; background: var(--cream-2); border-left: 4px solid var(--coral); border-radius: 12px; }
   .explainer .pull strong { color: var(--coral); font-style: normal; font-weight: 700; }
 
+  /* Here's what you can achieve - two columns (from /summer-challenge) */
+  .achieve-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1080px; margin: 0 auto; }
+  .achieve-col { background: var(--paper); border: 1px solid rgba(14,39,70,0.08); border-radius: 18px; padding: 28px 28px 22px; box-shadow: 0 18px 36px -24px rgba(14,39,70,0.18); }
+  .achieve-col-head { text-align: center; padding-bottom: 18px; border-bottom: 1px solid rgba(14,39,70,0.08); margin-bottom: 18px; }
+  .achieve-col-tag { display: inline-block; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--coral); font-weight: 700; padding: 5px 14px; background: rgba(217,119,87,0.14); border-radius: 999px; margin-bottom: 10px; }
+  .achieve-col-head h3 { font-family: 'Libre Baskerville', serif; font-size: 22px; color: var(--navy); font-weight: 700; margin: 0; line-height: 1.2; }
+  .achieve-card-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .achieve-card-list li { display: flex; align-items: center; gap: 12px; font-size: 15px; line-height: 1.4; color: var(--navy); white-space: nowrap; }
+  .achieve-card-list li > span:last-child { overflow: hidden; text-overflow: ellipsis; }
+  @media (max-width: 1024px) { .achieve-card-list li { white-space: normal; align-items: flex-start; } }
+  .achieve-check { flex: none; width: 26px; height: 26px; border-radius: 50%; background: rgba(217,119,87,0.18); color: var(--coral); display: grid; place-items: center; margin-top: 1px; }
+  .achieve-check svg { width: 13px; height: 13px; stroke: var(--coral); stroke-width: 2.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .achieve-closer { max-width: 760px; margin: 32px auto 0; text-align: center; font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 18px; line-height: 1.55; color: var(--navy); }
+  .achieve-closer strong { color: var(--coral); font-style: normal; font-weight: 700; }
+  .achieve-closer .closer-strong { font-style: normal; font-weight: 700; color: var(--navy); }
+  @media (max-width: 880px) { .achieve-columns { grid-template-columns: 1fr; } }
+
   /* Inside the challenge - 3 col grid like /free-reset .feat */
   .challenge { padding: 96px 28px; background: var(--paper); border-top: 1px solid rgba(14,39,70,0.06); }
   .challenge-grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -1008,20 +1025,22 @@ src="https://www.facebook.com/tr?id=1159782482636500&ev=PageView&noscript=1"
 <script type="text/babel">
 const { useState, useEffect, useRef, useCallback } = React;
 
-// The Black Friday price ends at 12pm UK on Monday 30 November 2026. UK is
-// on GMT from 25 Oct until late March, so 12:00Z is 12:00 UK exactly.
-// This is a real deadline: if it moves, change it here. If it is removed,
-// remove the countdown with it -- a clock running down to a date that does
-// not exist is what the DMCC Act 2024 treats as false urgency.
-const OFFER_END = new Date('2026-11-30T12:00:00Z').getTime();
-// Only used as the countdown's screen-reader label; the deadline is not
-// written out anywhere on the page.
-const OFFER_END_TEXT = '12pm on Monday 30th November';
-
-// Places remaining, shown by the offer card and the closing section.
-// Change this one number as they sell. It must match the real figure:
-// invented scarcity is an offence under the DMCC Act 2024.
-const PLACES_LEFT = 17;
+// Early-bird offer, run on ads only: join before midnight UK on 31 December 2026
+// and get 9 extra months FREE. From 1 January 2027 the page switches itself to
+// the January launch offer of 6 extra months (UK is on GMT then, so 00:00Z is
+// midnight UK). This is a real deadline: the 9 months must genuinely stop on
+// 1 January, and if the date moves, change it here. A countdown to a date that
+// does not mean anything is what the DMCC Act 2024 treats as false urgency.
+const EARLY_END = new Date('2027-01-01T00:00:00Z').getTime();
+const EARLY = Date.now() < EARLY_END;
+const MONTHS = EARLY ? 9 : 6;
+// £97 over 8 weeks + the extra months: 9 months is about 330 days (29.4p),
+// 6 months about 238 days (40.8p).
+const PER_DAY = EARLY ? '30p' : '41p';
+// Hero "normally" total: the challenge (£197) plus the extra months, priced
+// from a year's access at £297. 9 months = £222.75, so £197 + £223 = £420;
+// 6 months = £148.50, so £197 + £149 = £346.
+const NORMAL_TOTAL = EARLY ? 420 : 346;
 
 const CHECKOUT_URL = 'https://sales.thewlacademy.com/jan-challenge/';
 
@@ -1038,7 +1057,7 @@ const Arrow = ({ className = 'arrow' }) => (
 );
 const Shield = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>);
 
-function CTAButtons({ size = 'large', primaryLabel = 'Claim My Place \u2014 \u00A337' }) {
+function CTAButtons({ size = 'large', primaryLabel = 'Claim My Place \u2014 \u00A397' }) {
   if (size === 'compact') {
     return (
       <>
@@ -1075,17 +1094,27 @@ function CTAButtons({ size = 'large', primaryLabel = 'Claim My Place \u2014 \u00
 const CardIcon = () => (<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><line x1="2" y1="10.5" x2="22" y2="10.5"/><line x1="6" y1="16" x2="10" y2="16"/></svg>);
 
 function CountdownBanner() {
-  // Counts down to OFFER_END. Once it passes, the strip goes back to the plain
-  // promo line: it does NOT announce that the promo has ended, because whether
-  // the price actually changes at that moment is Anna's decision, not the
-  // clock's. A banner that closes the sale on its own was a real bug here once.
-  const [left, setLeft] = useState(Math.max(0, OFFER_END - Date.now()));
+  // Before the deadline: countdown to the end of the 9 months offer. After it:
+  // the plain January strip. Whoever has the page open across midnight sees
+  // the clock stop; a reload shows the 6 months offer.
+  const [left, setLeft] = useState(Math.max(0, EARLY_END - Date.now()));
   useEffect(() => {
-    const id = setInterval(() => setLeft(Math.max(0, OFFER_END - Date.now())), 1000);
+    if (!EARLY) return;
+    const id = setInterval(() => setLeft(Math.max(0, EARLY_END - Date.now())), 1000);
     return () => clearInterval(id);
   }, []);
+  if (!EARLY) {
+    return (
+      <div className="countdown-banner">
+        <div className="countdown-inner">
+          <span className="countdown-label">
+            <span className="cd-nowrap">January Challenge £97</span> <span className="cd-nowrap">+ {MONTHS} Extra Months FREE</span>
+          </span>
+        </div>
+      </div>
+    );
+  }
   const pad = (n) => String(n).padStart(2, '0');
-  const over = left <= 0;
   const d = Math.floor(left / 86400000);
   const h = Math.floor((left % 86400000) / 3600000);
   const m = Math.floor((left % 3600000) / 60000);
@@ -1094,10 +1123,10 @@ function CountdownBanner() {
     <div className="countdown-banner">
       <div className="countdown-inner">
         <span className="countdown-label">
-          <span className="cd-nowrap">Black Friday Promo</span>
+          <span className="cd-nowrap">Join before 1st January:</span> <span className="cd-nowrap">9 Extra Months FREE</span>
         </span>
-        {!over && (
-          <div className="countdown-row" aria-label={'Black Friday price ends at ' + OFFER_END_TEXT}>
+        {left > 0 && (
+          <div className="countdown-row" aria-label="9 extra months offer ends at midnight on 31st December">
             <div className="cd-item"><span className="cd-num">{d}</span><span className="cd-lab">days</span></div>
             <div className="cd-item"><span className="cd-num">{pad(h)}</span><span className="cd-lab">hrs</span></div>
             <div className="cd-item"><span className="cd-num">{pad(m)}</span><span className="cd-lab">mins</span></div>
@@ -1106,23 +1135,6 @@ function CountdownBanner() {
         )}
       </div>
     </div>
-  );
-}
-
-function NextEvolutionOfWLA() {
-  return (
-    <section className="explainer next-evolution mobile-tight-top" style={{ paddingTop: 56, paddingBottom: 56 }}>
-      <div className="explainer-inner" style={{ maxWidth: 820, textAlign: 'center' }}>
-        <div className="section-head">
-          <span className="eyebrow">A New Chapter</span>
-          <h2 className="serif">The next evolution of<br/><em>WLA is here.</em></h2>
-          <div className="next-evolution-sub"><span className="ne-navy">The Weight Loss &amp;</span> <span className="ne-coral">Lifestyle Academy</span></div>
-        </div>
-        <p>We're upgrading the entire WLA experience with improved coaching, accountability, tracking and support tools designed to help women achieve even better long-term results.</p>
-        <p>To celebrate Black Friday, we're opening a <strong>special coaching round</strong> for the January Challenge.</p>
-        <p>This is your <strong>one-off opportunity</strong> to join for <strong>£37</strong> (normally £197), with <strong>instant access to the WLA app</strong> the moment you sign up.</p>
-      </div>
-    </section>
   );
 }
 
@@ -1140,6 +1152,93 @@ function Bonuses() {
   );
 }
 
+const Check = () => (<svg viewBox="0 0 24 24"><polyline points="4 12.5 10 18 20 6.5"/></svg>);
+
+function JoinForExtraMonths() {
+  return (
+    <section className="explainer" style={{ paddingTop: 56, paddingBottom: 56 }}>
+      <div className="explainer-inner" style={{ maxWidth: 760, textAlign: 'center' }}>
+        <p style={{ fontFamily: '"Libre Baskerville", serif', fontSize: 'clamp(20px, 2.4vw, 28px)', fontStyle: 'italic', color: 'var(--navy)', lineHeight: 1.4, margin: 0 }}>
+          Join the <strong style={{ fontStyle: 'normal' }}>January Challenge today for 8 weeks</strong> and get <em style={{ color: 'var(--coral)' }}>{MONTHS} extra months of access FREE</em>. Everything you need to transform your body and keep your results long-term.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function HereIsWhatYouCanAchieve() {
+  const physical = [
+    'Lose up to a stone in 8 weeks',
+    'Drop inches from waist, hips, thighs',
+    'Reduce bloating, feel lighter',
+    'Improve body composition and tone',
+    'Wake up confident and energised',
+    'Clothes that fit and feel great',
+  ];
+  const longTerm = [
+    'Maintain your 8-week weight loss',
+    'Continue steady fat loss at your pace',
+    'Build healthy habits for life',
+    `Meal guides and coaching for ${MONTHS} more months`,
+    'Avoid start-stop and rebound weight gain',
+    'Refine nutrition as your body changes',
+  ];
+  return (
+    <section className="receive mobile-tight-top" style={{ paddingTop: 64, paddingBottom: 64 }}>
+      <div className="receive-inner">
+        <div className="section-head">
+          <span className="eyebrow">Here's What You Can Achieve</span>
+          <h2 className="serif">The results,<br/><em>short term and long.</em></h2>
+        </div>
+
+        <div className="achieve-columns">
+          <div className="achieve-col">
+            <div className="achieve-col-head"><span className="achieve-col-tag">In 8 Weeks</span><h3>Physical Results</h3></div>
+            <ul className="achieve-card-list">
+              {physical.map((it, i) => (
+                <li key={i}><span className="achieve-check"><Check /></span><span>{it}</span></li>
+              ))}
+            </ul>
+          </div>
+          <div className="achieve-col">
+            <div className="achieve-col-head"><span className="achieve-col-tag">For {MONTHS} More Months</span><h3>Long-Term Benefits</h3></div>
+            <ul className="achieve-card-list">
+              {longTerm.map((it, i) => (
+                <li key={i}><span className="achieve-check"><Check /></span><span>{it}</span></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <p className="achieve-closer">
+          That's less than <strong>{PER_DAY} a day</strong> for 8 weeks plus {MONTHS} extra months of expert coaching, meal guides and a complete system to lose fat and feel amazing.
+          <br/><br/>
+          <span className="closer-strong">This isn't just a program. It's a done-for-you fat loss system that keeps giving long after January.</span>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function ImagineThisYear() {
+  return (
+    <section className="explainer" style={{ paddingTop: 56, paddingBottom: 64 }}>
+      <div className="explainer-inner">
+        <div className="section-head">
+          <span className="eyebrow">Imagine This Being Your Year</span>
+          <h2 className="serif">The 8 Week January<br/>Challenge helps women<br/><em>lose the weight.</em></h2>
+        </div>
+        <p>Imagine reaching March feeling lighter, more energised, more confident, and still building momentum, instead of starting over again.</p>
+        <p>Not because you were perfect. But because you finally had the structure, the accountability, the support and the lifestyle that helped you keep going.</p>
+        <div className="story-callout">
+          <strong>That's what the WLA lifestyle is all about.</strong>
+          <p>Not just losing weight. Building results that actually LAST.</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Hero() {
   return (
     <section className="hero" id="top">
@@ -1147,21 +1246,34 @@ function Hero() {
         <h1 className="h1 serif">The WLA 8 Week<br/><span className="accent italic">January Challenge</span></h1>
         <ul className="hero-promises">
           <li><span className="hp-mark">✦</span><span><strong>Lose up to a stone</strong> in 8 weeks</span></li>
-          <li><span className="hp-mark">✦</span><span><strong>Reduce cravings</strong> within days</span></li>
-          <li><span className="hp-mark">✦</span><span><strong>Feel less bloated</strong>, fit back into your jeans</span></li>
-          <li><span className="hp-mark">✦</span><span><strong>Improve energy</strong>, health and confidence</span></li>
+          {EARLY ? (
+            <>
+              {/* Christmas wording until 31 December, then back to the everyday lines. */}
+              <li><span className="hp-mark">✦</span><span><strong>Beat the Christmas cravings</strong> and shift the festive bloat</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Start 2027</strong> with more energy, health and confidence</span></li>
+            </>
+          ) : (
+            <>
+              <li><span className="hp-mark">✦</span><span><strong>Reduce cravings</strong> within days</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Feel less bloated</strong>, fit back into your jeans</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Improve energy</strong>, health and confidence</span></li>
+            </>
+          )}
         </ul>
 
         <div className="hero-offer-card">
           <div className="hero-offer-line-1">Join the <em>January 8-Week Challenge</em></div>
-          <div className="hero-offer-line-2">+ Get the <em>Rest of 2026 FREE</em></div>
-          <div className="hero-offer-app">Instant access to the WLA App</div>
-          <div className="hero-offer-app hero-offer-bonus"><span className="bonus-tag">Bonus</span> FREE access to the 21 Day Fat Loss Reset</div>
-          <div className="hero-offer-line-3">Black Friday Promo <strong>£37</strong><br/>(normally <s>£197</s>)</div>
-          <div className="hero-offer-limit">First 100 places at £37. Price goes up once they're filled</div>
+          <div className="hero-offer-line-2">+ Get <em>{MONTHS} Extra Months FREE</em></div>
+          {EARLY && <div className="hero-offer-app">Bonus finishes <strong>31st December</strong></div>}
+          <div className="hero-offer-line-3">(normally <s>£{NORMAL_TOTAL}</s>, today only <strong>£97</strong>)</div>
+          <div className="hero-offer-limit">Limited places available</div>
         </div>
         <div className="hero-cta-row">
           <CTAButtons size="compact" />
+        </div>
+        <div className="pay-options">
+          <div className="pay-option"><div className="pay-option-lab">Pay Once</div><div className="pay-option-val">One-time <strong>£97</strong></div></div>
+          <div className="pay-option"><div className="pay-option-lab">Or Split It</div><div className="pay-option-val">3–4 easy payments with <strong>Klarna</strong> or <strong>Clearpay</strong> at checkout</div></div>
         </div>
         <div className="hero-start-date">
           <span className="hero-start-ic"><IcCalendar /></span>
@@ -1278,7 +1390,7 @@ function EvolvingInside() {
     { ic: <IcMedal />,     t: 'More support, accountability & lifestyle tools', d: 'Additional support, accountability and lifestyle tools designed to help women maintain results long term.' },
     { ic: <IcDoc />,       t: 'Shift members keep their access',              d: 'If you have access to the Shift members area, you will continue this access until we launch our app.' },
     { ic: <IcInfinity />,  t: 'Shift area included for founding members',     d: 'If you join as a founding member, you will access the Shift members area until we launch our new app.' },
-    { ic: <IcCalendar />,  t: 'Existing Shift members: time gets added on',   d: 'If you are an existing Shift member and want to take advantage of our Black Friday promo, it will be added onto your current end date.' },
+    { ic: <IcCalendar />,  t: 'Existing Shift members: time gets added on',   d: 'If you are an existing Shift member and want to take advantage of our January Challenge promo, it will be added onto your current end date.' },
   ];
   return (
     <section className="receive" style={{ paddingTop: 56, paddingBottom: 56 }}>
@@ -1693,23 +1805,23 @@ function WhatsIncluded() {
         </div>
 
         <div className="offer-block">
-          <h3 className="offer-title serif">Your <em>Black Friday</em> Promo</h3>
+          <h3 className="offer-title serif">Your <em>January Challenge</em> Promo</h3>
           <div className="offer-card">
             <ul className="offer-stack">
-              <li><span className="offer-tick">✔</span><span>The WLA <strong>8 Week January Challenge</strong></span></li>
+              <li><span className="offer-tick">✔</span><span>The WLA <strong>8 Week January Challenge</strong> (normally £197)</span></li>
               <li><span className="offer-tick">✔</span><span><strong>Instant Access Today</strong> to the WLA app, coaching, meal guides &amp; recipes</span></li>
-              <li className="offer-bonus"><span className="offer-tick">✔</span><span><span className="bonus-tag">Bonus</span> <strong>FREE access to the 21 Day Fat Loss Reset</strong></span></li>
+              <li><span className="offer-tick">✔</span><span><strong>{MONTHS} Extra Months of Access FREE</strong> (a year's access is normally £297)</span></li>
             </ul>
             <div className="offer-price">
-              <span className="offer-was">normally <s>£197</s></span>
-              <span className="offer-now-lab">Black Friday price</span>
-              <span className="offer-now"><em>£37</em></span>
+              <span className="offer-was">challenge normally <s>£197</s></span>
+              <span className="offer-now-lab">today only</span>
+              <span className="offer-now"><em>£97</em></span>
             </div>
           </div>
-          <div className="offer-note">Only <strong>£37</strong> for the first 100 women to join.<br /><strong>{PLACES_LEFT} places left</strong> &middot; price increases once they are gone</div>
+          <div className="offer-note">One payment of <strong>£97</strong>, no subscription.<br /><strong>Plus {MONTHS} extra months of access FREE.</strong>{EARLY && <><br />Bonus finishes 31st December.</>}</div>
         </div>
         <div className="receive-cta-wrap" style={{ marginTop: 40 }}>
-          <a href={CHECKOUT_URL} className="receive-cta-btn">Claim My Place &mdash; &pound;37 <Arrow /></a>
+          <a href={CHECKOUT_URL} className="receive-cta-btn">Claim My Place &mdash; &pound;97 <Arrow /></a>
         </div>
       </div>
     </section>
@@ -1720,7 +1832,7 @@ function FoundingMembersAlsoGet() {
   const items = [
     { ic: <IcSparkle />, t: 'Future app updates & new features', d: "Every update we ship while you're a member, included." },
     { ic: <IcRocket />,  t: 'Early access before public launch', d: "You're in before doors open to the wider audience." },
-    { ic: <IcMedal />,   t: 'The lowest price for The January Challenge', d: 'This pricing never returns once Black Friday ends.' },
+    { ic: <IcMedal />,   t: 'The lowest price for The January Challenge', d: 'This pricing never returns once this round closes.' },
   ];
   return (
     <section className="explainer" style={{ background: 'var(--cream-2)' }}>
@@ -1988,7 +2100,7 @@ function WhyJoinNow() {
           <span className="eyebrow">Why Now?</span>
           <h2 className="serif">Why join the<br/><em>January Challenge now?</em></h2>
         </div>
-        <p style={{ textAlign: 'center', maxWidth: 760, margin: '0 auto 28px' }}>Lock in the Black Friday price now and start the new year with a plan, a community and the support to finally stick with it, instead of starting from scratch in January.</p>
+        <p style={{ textAlign: 'center', maxWidth: 760, margin: '0 auto 28px' }}>Lock in the £97 price, plus {MONTHS} extra months FREE, and start the new year with a plan, a community and the support to finally stick with it, instead of starting from scratch in January.</p>
 
         <div className="why-now-boxes">
           <div className="why-now-box"><div className="why-now-lab">Lose up to</div><div className="why-now-num">a stone</div></div>
@@ -2000,8 +2112,8 @@ function WhyJoinNow() {
 
 
         <div className="story-callout" style={{ maxWidth: 980, margin: '28px auto 0' }}>
-          <strong>Only £37 for the first 100 women to join.</strong>
-          <p>Once the 100 places are gone, the price goes back to £197.</p>
+          <strong>Only £97, plus {MONTHS} extra months of access FREE.</strong>
+          <p>Join the 8 week challenge and keep going with the app, the meal guides and the coaching for {MONTHS} more months at no extra cost.</p>
         </div>
       </div>
     </section>
@@ -2012,7 +2124,7 @@ function InlineCTA({ note, foot = '7-day risk-free guarantee \u00b7 one payment,
   return (
     <div className="inline-cta">
       {note && <p className="inline-cta-note">{note}</p>}
-      <a href={CHECKOUT_URL} className="receive-cta-btn">Claim My Place &mdash; &pound;37 <Arrow /></a>
+      <a href={CHECKOUT_URL} className="receive-cta-btn">Claim My Place &mdash; &pound;97 <Arrow /></a>
       <div className="inline-cta-foot">{foot}</div>
     </div>
   );
@@ -2035,7 +2147,7 @@ function GuaranteeSection() {
           <p>If you genuinely feel it's not for you, simply email us for a <strong>full refund</strong>.</p>
           <p>No awkward conversations. No questions asked.</p>
           <p className="g-close">You have absolutely nothing to lose by trying.</p>
-          <InlineCTA foot={'One payment of \u00a337. No subscription.'} />
+          <InlineCTA foot={'One payment of \u00a397. No subscription.'} />
         </div>
       </div>
     </section>
@@ -2113,11 +2225,38 @@ function VideoTestimonials() {
 
 function Limited() {
   return (
-    <section className="limited" style={{ paddingTop: 48, paddingBottom: 48 }}>
+    <section className="limited" style={{ paddingTop: 56, paddingBottom: 56 }}>
       <div className="limited-inner">
         <div className="limited-head">
-          <h2 className="serif">Only £37 for the<br/><em>first 100 women.</em></h2>
-          <p className="lead"><strong>{PLACES_LEFT} places left.</strong> The price increases once they are filled.</p>
+          <h2 className="serif">Limited Places Available For<br/><em>January Challenge.</em></h2>
+          <p className="lead">Once these places are gone, the promo ends and pricing returns to standard.{EARLY && <><br /><strong>The 9 extra months FREE ends at midnight on 31st December.</strong></>}</p>
+        </div>
+
+        <div className="limited-cards">
+          <div className="limited-card warn">
+            <div className="card-tag">Once Places Fill</div>
+            <h3>This exact offer disappears</h3>
+            <ul>
+              <li>£97 January pricing disappears</li>
+              <li>Pricing returns to standard</li>
+              <li>The {MONTHS} extra months FREE bonus ends</li>
+            </ul>
+          </div>
+          <div className="limited-card win">
+            <div className="card-tag">January Challenge Members Lock In</div>
+            <h3>The full <em>January Promo</em></h3>
+            <ul>
+              <li>The 8 Week January Challenge</li>
+              <li>{MONTHS} extra months of access FREE</li>
+              <li>The WLA app, meal guides, recipes &amp; coaching</li>
+              <li>Lowest price for joining The January Challenge</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="limited-closing">
+          <p><strong>The women who actually transform</strong> are usually the women who stay connected to coaching, accountability and a community that keeps them going.</p>
+          <p>This isn't about starting another diet. It's about finally having the structure, support and tools to lose the weight in 8 weeks <em>and</em> learn how to keep it off for the months ahead.</p>
         </div>
       </div>
     </section>
@@ -2219,9 +2358,9 @@ function FinalCTA() {
   return (
     <section className="final-cta" style={{ paddingTop: 56 }}>
       <div className="final-cta-inner">
-        <div className="founding-tag" style={{ marginBottom: 18 }}>Black Friday · First 100 Only</div>
+        <div className="founding-tag" style={{ marginBottom: 18 }}>£97 · {MONTHS} Extra Months FREE · Limited Places</div>
         <h2 className="serif">This January,<br/><em>you won't be doing it alone.</em></h2>
-        <p>Eight weeks from Monday 11th January, with the app, the meal guides and the coaching in your hands <strong>from today.</strong> One payment of <strong>£37.</strong></p>
+        <p>Eight weeks from Monday 11th January, with the app, the meal guides and the coaching in your hands <strong>from today.</strong> One payment of <strong>£97</strong>, plus <strong>{MONTHS} extra months of access FREE.</strong></p>
         <div className="final-buttons">
           <CTAButtons />
         </div>
@@ -2258,7 +2397,7 @@ function StickyCTA() {
   return (
     <div className={'sticky-cta' + (show ? ' show' : '')}>
       <div className="text">
-        <strong>January Challenge · £37 · Instant Access</strong>
+        <strong>January Challenge · £97 · {MONTHS} Months FREE</strong>
       </div>
       <div className="sticky-cta-buttons">
         <a href={CHECKOUT_URL} className="sticky-cta-card"><CardIcon /> Debit Card</a>
@@ -2282,6 +2421,8 @@ function Page() {
       <WhyTheChallengeWorks />
       <EightWeekTimeline />
       <HowItWorks />
+      <JoinForExtraMonths />
+      <HereIsWhatYouCanAchieve />
       <WhatsIncluded />
       <RecipeWall />
       <AppGallery />
@@ -2292,6 +2433,7 @@ function Page() {
       <WhyJoinNow />
       <MeetAnna />
       <VideoTestimonials />
+      <ImagineThisYear />
       <FAQ />
       <Limited />
       <FinalCTA />
