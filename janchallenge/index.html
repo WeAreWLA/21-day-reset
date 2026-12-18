@@ -1228,9 +1228,20 @@ function Hero() {
         <h1 className="h1 serif">The WLA 8 Week<br/><span className="accent italic">January Challenge</span></h1>
         <ul className="hero-promises">
           <li><span className="hp-mark">✦</span><span><strong>Lose up to a stone</strong> in 8 weeks</span></li>
-          <li><span className="hp-mark">✦</span><span><strong>Reduce cravings</strong> within days</span></li>
-          <li><span className="hp-mark">✦</span><span><strong>Feel less bloated</strong>, fit back into your jeans</span></li>
-          <li><span className="hp-mark">✦</span><span><strong>Improve energy</strong>, health and confidence</span></li>
+          {EARLY ? (
+            <>
+              {/* Christmas wording until 31 December, then back to the everyday lines. */}
+              <li><span className="hp-mark">✦</span><span><strong>Beat the Christmas cravings</strong> within days</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Shift the festive bloat</strong>, fit back into your jeans</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Start 2027</strong> with more energy, health and confidence</span></li>
+            </>
+          ) : (
+            <>
+              <li><span className="hp-mark">✦</span><span><strong>Reduce cravings</strong> within days</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Feel less bloated</strong>, fit back into your jeans</span></li>
+              <li><span className="hp-mark">✦</span><span><strong>Improve energy</strong>, health and confidence</span></li>
+            </>
+          )}
         </ul>
 
         <div className="hero-offer-card">
