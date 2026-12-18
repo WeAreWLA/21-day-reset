@@ -1,5 +1,5 @@
 <!--
-  ThriveCart cart content snippet — Founding Members offer.
+  ThriveCart cart content snippet: 8 Week January Challenge.
   Paste this block into your ThriveCart cart page's HTML content area.
   ThriveCart's own checkout form (name, email, card / PayPal) renders separately —
   this is the marketing content that wraps around it.
@@ -136,13 +136,13 @@
 
     <!-- HERO -->
     <div class="hero">
-      <div class="pill">✦ January Challenge Promo ✦</div>
+      <div class="pill"><span class="wla-early">✦ Bonus finishes 31st December ✦</span><span class="wla-late" hidden>✦ January Challenge Promo ✦</span></div>
       <h1 class="serif"><span class="ln">Join the January <span class="nb">8-Week</span></span><span class="ln">Fat Loss Challenge</span><span class="ln accent">+ get <span class="wla-months">9</span> extra months FREE</span></h1>
-      <p class="lede">Instant access to the WLA App from the moment you join — the app, meal guides, recipes and coaching are yours straight away, the 8 week challenge starts on Monday 11th January, and you get <span class="wla-months">9</span> extra months of access FREE.</p>
+      <p class="lede"><span class="wla-early">Lose up to a stone in 8 weeks, beat the Christmas cravings and shift the festive bloat.</span><span class="wla-late" hidden>Lose up to a stone in 8 weeks, reduce cravings and feel less bloated.</span> Your access starts today and the challenge starts on Monday 11th January.</p>
       <div class="price-line">
         <span class="pl-text">Today you pay</span>
         <span class="pl-now">£97</span>
-        <span class="pl-was">(challenge normally <s>£197</s>)</span>
+        <span class="pl-was">(normally <s>£<span class="wla-total">420</span></s>)</span>
       </div>
     </div>
 
@@ -248,6 +248,10 @@
   if (Date.now() >= new Date('2027-01-01T00:00:00Z').getTime()) {
     document.querySelectorAll('.wla-months').forEach(function (el) { el.textContent = '6'; });
     document.querySelectorAll('.wla-early').forEach(function (el) { el.remove(); });
+    document.querySelectorAll('.wla-late').forEach(function (el) { el.hidden = false; });
+    // Challenge £197 + 6 months worked out from £297 a year (£149) = £346.
+    // Before the deadline it is £197 + 9 months (£223) = £420, as on the page.
+    document.querySelectorAll('.wla-total').forEach(function (el) { el.textContent = '346'; });
   }
 
 (function(){
