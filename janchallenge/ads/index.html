@@ -24,13 +24,15 @@
        offer   peach  -> navy
        foot    navy   -> coral                                        */
   .ad { position: relative; overflow: hidden; display: flex; flex-direction: column;
-        background: var(--peach-light); color: var(--navy);
+        background: var(--cream); color: var(--navy);
         box-shadow: 0 30px 80px rgba(0,0,0,.5); }
   #ad-square   { width: 1080px; height: 1080px; }
   #ad-portrait { width: 1080px; height: 1350px; }
   #ad-story    { width: 1080px; height: 1920px; }
 
-  .strip { background: var(--navy); color: var(--paper); text-align: center;
+  /* Cream body and a coral strip with navy text, the same as the top of the
+     sales page (its background and its countdown banner). */
+  .strip { background: var(--coral-soft); color: var(--navy); text-align: center;
            font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
 
   .body { flex: 1; min-height: 0; display: flex; flex-direction: column;
