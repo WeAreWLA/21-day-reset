@@ -1048,6 +1048,9 @@ const CHECKOUT_URL = 'https://sales.thewlacademy.com/jan-challenge/';
 // Not shared with any other campaign: the founding-members, summer-challenge
 // and summer-challenge-preview pages use a different link. If a new campaign
 // is built from this page, replace this before it goes live.
+// PayPal is switched off for now: false hides every PayPal button on the page.
+// Set it back to true to bring them back, with the same link as below.
+const SHOW_PAYPAL = false;
 const PAYPAL_URL = 'https://www.paypal.com/ncp/payment/EEWZPMZH5BTYQ';
 
 const Arrow = ({ className = 'arrow' }) => (
@@ -1061,13 +1064,15 @@ function CTAButtons({ size = 'large', primaryLabel = 'Claim My Place \u2014 \u00
   if (size === 'compact') {
     return (
       <>
-        <div className="cta-pair">
+        <div className="cta-pair" style={SHOW_PAYPAL ? undefined : { gridTemplateColumns: '1fr', maxWidth: 300 }}>
           <a href={CHECKOUT_URL} className="cta-btn compact">
             <CardIcon /> Debit Card
           </a>
-          <a href={PAYPAL_URL} className="paypal-btn compact" target="_blank" rel="noopener">
-            <span className="pp-logo"><span className="pp-pay">Pay</span><span className="pp-pal">Pal</span></span>
-          </a>
+          {SHOW_PAYPAL && (
+            <a href={PAYPAL_URL} className="paypal-btn compact" target="_blank" rel="noopener">
+              <span className="pp-logo"><span className="pp-pay">Pay</span><span className="pp-pal">Pal</span></span>
+            </a>
+          )}
         </div>
         <div className="micro-foot compact">
           <span className="risk-pill"><Shield /> 7-Day Risk-Free Guarantee</span>
@@ -1080,10 +1085,14 @@ function CTAButtons({ size = 'large', primaryLabel = 'Claim My Place \u2014 \u00
       <a href={CHECKOUT_URL} className="cta-btn">
         {primaryLabel} <Arrow />
       </a>
-      <div className="or-divider"><span>or</span></div>
-      <a href={PAYPAL_URL} className="paypal-btn" target="_blank" rel="noopener">
-        Pay With <span className="pp-logo"><span className="pp-pay">Pay</span><span className="pp-pal">Pal</span></span>
-      </a>
+      {SHOW_PAYPAL && (
+        <>
+          <div className="or-divider"><span>or</span></div>
+          <a href={PAYPAL_URL} className="paypal-btn" target="_blank" rel="noopener">
+            Pay With <span className="pp-logo"><span className="pp-pay">Pay</span><span className="pp-pal">Pal</span></span>
+          </a>
+        </>
+      )}
       <div className="micro-foot">
         <span className="risk-pill"><Shield /> 7-Day Risk-Free Guarantee</span>
       </div>
@@ -2399,11 +2408,13 @@ function StickyCTA() {
       <div className="text">
         <strong>January Challenge · £97 · {MONTHS} Months FREE</strong>
       </div>
-      <div className="sticky-cta-buttons">
+      <div className="sticky-cta-buttons" style={SHOW_PAYPAL ? undefined : { gridTemplateColumns: '1fr' }}>
         <a href={CHECKOUT_URL} className="sticky-cta-card"><CardIcon /> Debit Card</a>
-        <a href={PAYPAL_URL} className="sticky-cta-paypal" target="_blank" rel="noopener">
-          <span className="pp-logo"><span className="pp-pay">Pay</span><span className="pp-pal">Pal</span></span>
-        </a>
+        {SHOW_PAYPAL && (
+          <a href={PAYPAL_URL} className="sticky-cta-paypal" target="_blank" rel="noopener">
+            <span className="pp-logo"><span className="pp-pay">Pay</span><span className="pp-pal">Pal</span></span>
+          </a>
+        )}
       </div>
     </div>
   );
