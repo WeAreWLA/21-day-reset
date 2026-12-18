@@ -1023,6 +1023,10 @@ const MONTHS = EARLY ? 9 : 6;
 // £97 over 8 weeks + the extra months: 9 months is about 330 days (29.4p),
 // 6 months about 238 days (40.8p).
 const PER_DAY = EARLY ? '30p' : '41p';
+// Hero "normally" total: the challenge (£197) plus the extra months, priced
+// from a year's access at £297. 9 months = £222.75, so £197 + £223 = £420;
+// 6 months = £148.50, so £197 + £149 = £346.
+const NORMAL_TOTAL = EARLY ? 420 : 346;
 
 const CHECKOUT_URL = 'https://sales.thewlacademy.com/janchallenge/';
 
@@ -1248,7 +1252,7 @@ function Hero() {
           <div className="hero-offer-line-1">Join the <em>January 8-Week Challenge</em></div>
           <div className="hero-offer-line-2">+ Get <em>{MONTHS} Extra Months FREE</em></div>
           {EARLY && <div className="hero-offer-app">Bonus finishes <strong>31st December</strong></div>}
-          <div className="hero-offer-line-3">(normally <s>£197</s>, today only <strong>£97</strong>)</div>
+          <div className="hero-offer-line-3">(normally <s>£{NORMAL_TOTAL}</s>, today only <strong>£97</strong>)</div>
           <div className="hero-offer-limit">Limited places available</div>
         </div>
         <div className="hero-cta-row">
