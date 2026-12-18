@@ -137,8 +137,8 @@
     <!-- HERO -->
     <div class="hero">
       <div class="pill">✦ January Challenge Promo ✦</div>
-      <h1 class="serif"><span class="ln">Join the January <span class="nb">8-Week</span></span><span class="ln">Fat Loss Challenge</span><span class="ln accent">+ get 6 extra months FREE</span></h1>
-      <p class="lede">Instant access to the WLA App from the moment you join — the app, meal guides, recipes and coaching are yours straight away, the 8 week challenge starts on Monday 11th January, and you get 6 extra months of access FREE.</p>
+      <h1 class="serif"><span class="ln">Join the January <span class="nb">8-Week</span></span><span class="ln">Fat Loss Challenge</span><span class="ln accent">+ get <span class="wla-months">9</span> extra months FREE</span></h1>
+      <p class="lede">Instant access to the WLA App from the moment you join — the app, meal guides, recipes and coaching are yours straight away, the 8 week challenge starts on Monday 11th January, and you get <span class="wla-months">9</span> extra months of access FREE.</p>
       <div class="price-line">
         <span class="pl-text">Today you pay</span>
         <span class="pl-now">£97</span>
@@ -174,7 +174,7 @@
           <span>You pay today</span>
           <span class="price"><span class="currency">£</span>97<span class="term"> one-off</span></span>
         </div>
-        <p class="per-week">Plus <strong>6 extra months of access FREE</strong>.</p>
+        <p class="per-week">Plus <strong><span class="wla-months">9</span> extra months of access FREE</strong>.<span class="wla-early"> Join before 1st January: from 1st January it's 6 months.</span></p>
       </div>
     </div>
 
@@ -211,7 +211,7 @@
         <path d="M12 2v6"/><path d="M16 4l-4-2-4 2"/><circle cx="12" cy="15" r="7"/><polyline points="12 12 12 15 14 17"/>
       </svg>
       <div class="copy">
-        <strong>6 extra months of access FREE</strong> when you join the January Challenge today.
+        <strong><span class="wla-months">9</span> extra months of access FREE</strong> when you join the January Challenge today.
       </div>
     </div>
 
@@ -241,6 +241,14 @@
 </div>
 
 <script>
+  // Early-bird offer: 9 extra months FREE until midnight UK on 31 December 2026
+  // (UK is on GMT, so 00:00Z is midnight). From 1 January it shows the January
+  // launch offer of 6 months. Same date as EARLY_END on /janchallenge.
+  if (Date.now() >= new Date('2027-01-01T00:00:00Z').getTime()) {
+    document.querySelectorAll('.wla-months').forEach(function (el) { el.textContent = '6'; });
+    document.querySelectorAll('.wla-early').forEach(function (el) { el.remove(); });
+  }
+
 (function(){
   document.querySelectorAll('.wla-cart .carousel').forEach(function(c){
     var track = c.querySelector('[data-wla-track]');
