@@ -694,6 +694,23 @@ src="https://www.facebook.com/tr?id=1159782482636500&ev=PageView&noscript=1"
   .explainer .pull { font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 21px; line-height: 1.5; color: var(--navy); margin: 28px 0; padding: 22px 28px; background: var(--cream-2); border-left: 4px solid var(--coral); border-radius: 12px; }
   .explainer .pull strong { color: var(--coral); font-style: normal; font-weight: 700; }
 
+  /* Here's what you can achieve - two columns (from /summer-challenge) */
+  .achieve-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1080px; margin: 0 auto; }
+  .achieve-col { background: var(--paper); border: 1px solid rgba(14,39,70,0.08); border-radius: 18px; padding: 28px 28px 22px; box-shadow: 0 18px 36px -24px rgba(14,39,70,0.18); }
+  .achieve-col-head { text-align: center; padding-bottom: 18px; border-bottom: 1px solid rgba(14,39,70,0.08); margin-bottom: 18px; }
+  .achieve-col-tag { display: inline-block; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--coral); font-weight: 700; padding: 5px 14px; background: rgba(217,119,87,0.14); border-radius: 999px; margin-bottom: 10px; }
+  .achieve-col-head h3 { font-family: 'Libre Baskerville', serif; font-size: 22px; color: var(--navy); font-weight: 700; margin: 0; line-height: 1.2; }
+  .achieve-card-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .achieve-card-list li { display: flex; align-items: center; gap: 12px; font-size: 15px; line-height: 1.4; color: var(--navy); white-space: nowrap; }
+  .achieve-card-list li > span:last-child { overflow: hidden; text-overflow: ellipsis; }
+  @media (max-width: 1024px) { .achieve-card-list li { white-space: normal; align-items: flex-start; } }
+  .achieve-check { flex: none; width: 26px; height: 26px; border-radius: 50%; background: rgba(217,119,87,0.18); color: var(--coral); display: grid; place-items: center; margin-top: 1px; }
+  .achieve-check svg { width: 13px; height: 13px; stroke: var(--coral); stroke-width: 2.8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .achieve-closer { max-width: 760px; margin: 32px auto 0; text-align: center; font-family: 'Libre Baskerville', serif; font-style: italic; font-size: 18px; line-height: 1.55; color: var(--navy); }
+  .achieve-closer strong { color: var(--coral); font-style: normal; font-weight: 700; }
+  .achieve-closer .closer-strong { font-style: normal; font-weight: 700; color: var(--navy); }
+  @media (max-width: 880px) { .achieve-columns { grid-template-columns: 1fr; } }
+
   /* Inside the challenge - 3 col grid like /free-reset .feat */
   .challenge { padding: 96px 28px; background: var(--paper); border-top: 1px solid rgba(14,39,70,0.06); }
   .challenge-grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -1064,23 +1081,6 @@ function CountdownBanner() {
   );
 }
 
-function NextEvolutionOfWLA() {
-  return (
-    <section className="explainer next-evolution mobile-tight-top" style={{ paddingTop: 56, paddingBottom: 56 }}>
-      <div className="explainer-inner" style={{ maxWidth: 820, textAlign: 'center' }}>
-        <div className="section-head">
-          <span className="eyebrow">A New Chapter</span>
-          <h2 className="serif">The next evolution of<br/><em>WLA is here.</em></h2>
-          <div className="next-evolution-sub"><span className="ne-navy">The Weight Loss &amp;</span> <span className="ne-coral">Lifestyle Academy</span></div>
-        </div>
-        <p>We're upgrading the entire WLA experience with improved coaching, accountability, tracking and support tools designed to help women achieve even better long-term results.</p>
-        <p>To celebrate the new year, we're opening a <strong>special coaching round</strong> for the January Challenge.</p>
-        <p>This is your <strong>one-off opportunity</strong> to join for <strong>£97</strong> (normally £197) and get <strong>6 extra months of access FREE</strong>, with <strong>instant access to the WLA app</strong> the moment you sign up.</p>
-      </div>
-    </section>
-  );
-}
-
 function Bonuses() {
   return (
     <section className="receive" style={{ paddingTop: 56, paddingBottom: 56 }}>
@@ -1089,6 +1089,93 @@ function Bonuses() {
           <span className="eyebrow">Early Bird Bonuses</span>
           <h2 className="serif">Join early, <em>unlock extras.</em></h2>
           <p>A small selection of bonuses for the very first sign-ups, revealed shortly. Get in early to make sure you don't miss out.</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const Check = () => (<svg viewBox="0 0 24 24"><polyline points="4 12.5 10 18 20 6.5"/></svg>);
+
+function JoinForSixMonths() {
+  return (
+    <section className="explainer" style={{ paddingTop: 56, paddingBottom: 56 }}>
+      <div className="explainer-inner" style={{ maxWidth: 760, textAlign: 'center' }}>
+        <p style={{ fontFamily: '"Libre Baskerville", serif', fontSize: 'clamp(20px, 2.4vw, 28px)', fontStyle: 'italic', color: 'var(--navy)', lineHeight: 1.4, margin: 0 }}>
+          Join the <strong style={{ fontStyle: 'normal' }}>January Challenge today for 8 weeks</strong> and get <em style={{ color: 'var(--coral)' }}>6 extra months of access FREE</em>. Everything you need to transform your body and keep your results long-term.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function HereIsWhatYouCanAchieve() {
+  const physical = [
+    'Lose up to a stone in 8 weeks',
+    'Drop inches from waist, hips, thighs',
+    'Reduce bloating, feel lighter',
+    'Improve body composition and tone',
+    'Wake up confident and energised',
+    'Clothes that fit and feel great',
+  ];
+  const longTerm = [
+    'Maintain your 8-week weight loss',
+    'Continue steady fat loss at your pace',
+    'Build healthy habits for life',
+    'Meal guides and coaching for 6 more months',
+    'Avoid start-stop and rebound weight gain',
+    'Refine nutrition as your body changes',
+  ];
+  return (
+    <section className="receive mobile-tight-top" style={{ paddingTop: 64, paddingBottom: 64 }}>
+      <div className="receive-inner">
+        <div className="section-head">
+          <span className="eyebrow">Here's What You Can Achieve</span>
+          <h2 className="serif">The results,<br/><em>short term and long.</em></h2>
+        </div>
+
+        <div className="achieve-columns">
+          <div className="achieve-col">
+            <div className="achieve-col-head"><span className="achieve-col-tag">In 8 Weeks</span><h3>Physical Results</h3></div>
+            <ul className="achieve-card-list">
+              {physical.map((it, i) => (
+                <li key={i}><span className="achieve-check"><Check /></span><span>{it}</span></li>
+              ))}
+            </ul>
+          </div>
+          <div className="achieve-col">
+            <div className="achieve-col-head"><span className="achieve-col-tag">For 6 More Months</span><h3>Long-Term Benefits</h3></div>
+            <ul className="achieve-card-list">
+              {longTerm.map((it, i) => (
+                <li key={i}><span className="achieve-check"><Check /></span><span>{it}</span></li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <p className="achieve-closer">
+          That's less than <strong>41p a day</strong> for 8 weeks plus 6 extra months of expert coaching, meal guides and a complete system to lose fat and feel amazing.
+          <br/><br/>
+          <span className="closer-strong">This isn't just a program. It's a done-for-you fat loss system that keeps giving long after January.</span>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function ImagineThisYear() {
+  return (
+    <section className="explainer" style={{ paddingTop: 56, paddingBottom: 64 }}>
+      <div className="explainer-inner">
+        <div className="section-head">
+          <span className="eyebrow">Imagine This Being Your Year</span>
+          <h2 className="serif">The 8 Week January<br/>Challenge helps women<br/><em>lose the weight.</em></h2>
+        </div>
+        <p>Imagine reaching March feeling lighter, more energised, more confident, and still building momentum, instead of starting over again.</p>
+        <p>Not because you were perfect. But because you finally had the structure, the accountability, the support and the lifestyle that helped you keep going.</p>
+        <div className="story-callout">
+          <strong>That's what the WLA lifestyle is all about.</strong>
+          <p>Not just losing weight. Building results that actually LAST.</p>
         </div>
       </div>
     </section>
@@ -1116,6 +1203,10 @@ function Hero() {
         </div>
         <div className="hero-cta-row">
           <CTAButtons size="compact" />
+        </div>
+        <div className="pay-options">
+          <div className="pay-option"><div className="pay-option-lab">Pay Once</div><div className="pay-option-val">One-time <strong>£97</strong></div></div>
+          <div className="pay-option"><div className="pay-option-lab">Or Split It</div><div className="pay-option-val">3–4 easy payments with <strong>Klarna</strong> or <strong>Clearpay</strong> at checkout</div></div>
         </div>
         <div className="hero-start-date">
           <span className="hero-start-ic"><IcCalendar /></span>
@@ -2237,6 +2328,8 @@ function Page() {
       <WhyTheChallengeWorks />
       <EightWeekTimeline />
       <HowItWorks />
+      <JoinForSixMonths />
+      <HereIsWhatYouCanAchieve />
       <WhatsIncluded />
       <RecipeWall />
       <AppGallery />
@@ -2247,6 +2340,7 @@ function Page() {
       <WhyJoinNow />
       <MeetAnna />
       <VideoTestimonials />
+      <ImagineThisYear />
       <FAQ />
       <Limited />
       <FinalCTA />
