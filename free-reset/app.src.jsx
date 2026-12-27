@@ -98,7 +98,7 @@ function TopBanner() {
   const pad = (n) => (left === null ? '--' : String(n).padStart(2, '0'));
   return (
     <div className="urgency-banner top-banner" role="timer" aria-live="off">
-      <span><strong><span aria-hidden="true">⏳ </span>Time left to join</strong></span>
+      <span><strong><span aria-hidden="true">⏳ </span>Doors close in</strong></span>
       <span className="tb-clock">
         <span className="tb-unit"><b>{left === null ? '--' : d}</b>{d === 1 ? 'day' : 'days'}</span>
         <span className="tb-unit"><b>{pad(h)}</b>hrs</span>
