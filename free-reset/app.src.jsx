@@ -38,19 +38,11 @@ const focusOptin = () => {
   setTimeout(() => { const el = document.querySelector('#optin input:not([type=hidden])'); if (el) el.focus({ preventScroll: true }); }, 600);
 };
 
-const isBonusLive = () => {
-  // Cookbook bonus runs until the end of 23rd December (UK time)
-  try {
-    const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' })
-      .formatToParts(new Date()).reduce((a, p) => (a[p.type] = p.value, a), {});
-    return (parts.year + parts.month + parts.day) < '20261224';
-  } catch (_) {
-    return new Date() < new Date('2026-12-24T00:00:00Z');
-  }
-};
+// The cookbook bonus now runs for everyone who joins this round
+const isBonusLive = () => true;
 
-// Cookbook bonus ends at midnight going into 24th December (UK time, GMT in December)
-const BONUS_DEADLINE = Date.parse('2026-12-24T00:00:00Z');
+// Countdown to the reset starting: midnight going into Monday 4th January (UK time, GMT in January)
+const BONUS_DEADLINE = Date.parse('2027-01-04T00:00:00Z');
 
 // Starts as null so the pre-rendered HTML and the first browser render match;
 // the real time fills in straight after the page loads.
@@ -106,7 +98,7 @@ function TopBanner() {
   const pad = (n) => (left === null ? '--' : String(n).padStart(2, '0'));
   return (
     <div className="urgency-banner top-banner" role="timer" aria-live="off">
-      <span><strong><span aria-hidden="true">🎁 </span>Free cookbook bonus ends in</strong></span>
+      <span><strong><span aria-hidden="true">⏳ </span>Time left to join</strong></span>
       <span className="tb-clock">
         <span className="tb-unit"><b>{left === null ? '--' : d}</b>{d === 1 ? 'day' : 'days'}</span>
         <span className="tb-unit"><b>{pad(h)}</b>hrs</span>
@@ -187,7 +179,7 @@ function Hero() {
           <div className="jh-tick">5 day fat loss meal plan: breakfast, lunch and dinner sorted</div>
           {isBonusLive() && (
             <>
-              <div className="jh-tick" data-bonus><span className="jh-bonus">Bonus</span> Join before Christmas Eve for a FREE Weight Loss Cookbook</div>
+              <div className="jh-tick" data-bonus><span className="jh-bonus">Bonus</span> FREE Weight Loss Cookbook, sent straight to your inbox</div>
             </>
           )}
 
@@ -357,7 +349,7 @@ function Inside() {
       <div className="inside-grid">
         {items.map((it, i) => (
           <div className="feat" key={i}>
-            {it.bonus && isBonusLive() && <span className="bonus-pill" data-bonus>Bonus · Join before 24th Dec</span>}
+            {it.bonus && isBonusLive() && <span className="bonus-pill" data-bonus>Bonus · FREE cookbook</span>}
             <div className="ic">{it.ic}</div>
             <h3>{it.t}</h3>
             <p>{it.d}</p>
